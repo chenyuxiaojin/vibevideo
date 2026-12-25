@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GPT-6.3 加 Blender 幕后：让 AI 写代码造一条 48 秒的片子，它跑了 21 小时 · 陈与小金</title>
+<meta name="description" content="《GPT-6.3 加 Blender，真能干翻视频模型吗？》11 分 59 秒，4:3。片里的 48 秒《天工》由 GPT-6.3 在 Blender 里建模、打灯、逐帧渲染，跑了 21 小时。整条片我发了 249 条消息，Claude Code 操作 1,561 次，GPT-6.3 另做 17 场。">
+<meta name="author" content="陈与小金">
+<link rel="author" href="https://xiaochens.com/">
+<link rel="canonical" href="https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/">
+<link rel="alternate" type="text/markdown" href="https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/README.md" title="文字版">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="陈与小金 · 视频幕后">
+<meta property="og:title" content="GPT-6.3 加 Blender 幕后：让 AI 写代码造一条 48 秒的片子，它跑了 21 小时">
+<meta property="og:description" content="一道题，21 小时，1,152 帧，95 帧返工，最后 15 秒还是换了画风。开头改五轮、第二章试三种快慢、后四章 72 分钟铺满、渲 4K 时电脑重启。12 段循环片段、两张时间图、返工前后对照。">
+<meta property="og:url" content="https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/">
+<meta property="og:image" content="https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="article:published_time" content="2026-12-17">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GPT-6.3 加 Blender 幕后：让 AI 写代码造一条 48 秒的片子，它跑了 21 小时">
+<meta name="twitter:description" content="一道题，21 小时，1,152 帧，95 帧返工，最后 15 秒还是换了画风。开头改五轮、第二章试三种快慢、后四章 72 分钟铺满、渲 4K 时电脑重启。12 段循环片段、两张时间图、返工前后对照。">
+<meta name="twitter:image" content="https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/cover.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://xiaochens.com/#person", "name": "陈与小金", "alternateName": ["chenyuxiaojin", "CYXJ"], "jobTitle": "Forward Deployed Engineer（FDE）· AI 落地", "description": "非程序员，用 Claude Code、Codex、Remotion 与 Agent Skills 把想法做成真实项目——选题、脚本、拍摄、剪辑、发布、复盘，全程公开。", "url": "https://xiaochens.com/", "knowsAbout": ["AI 内容生产", "AI 视频工作流", "Claude Code", "Codex", "Remotion", "Agent Skills", "MCP Server", "DaVinci Resolve", "非技术背景 AI 实操"], "sameAs": ["https://blog.xiaochens.com/", "https://github.com/chenyuxiaojin", "https://www.youtube.com/@cyxj_ai", "https://space.bilibili.com/505358756", "https://v.douyin.com/A1qVQrOgPjY/", "https://x.com/cyxjya", "https://chenyuxiaojin.github.io/vibevideo/"]}, {"@type": "VideoObject", "@id": "https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/#video", "name": "GPT-6.3 加 Blender，真能干翻视频模型吗？", "description": "GPT-6.3 发布后，很多人让它写代码在 Blender 里做三维片子。这条片讲它现在能做到什么、凭什么能做到、和上一代差在哪，再出一道《天工》的题实测：48 秒，跑了 21 小时。最后讲写代码做三维和视频生成模型该怎么选。", "thumbnailUrl": ["https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/cover.jpg"], "uploadDate": "2026-12-17", "duration": "PT11M59S", "inLanguage": "zh-CN", "creator": {"@id": "https://xiaochens.com/#person"}, "keywords": "GPT-6.3, Blender, Cycles, 三维动画, 视频生成模型, 天工开物, Codex, Claude Code, Remotion, AI 做视频"}, {"@type": "TechArticle", "@id": "https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/#article", "headline": "GPT-6.3 加 Blender 幕后：让 AI 写代码造一条 48 秒的片子，它跑了 21 小时", "description": "一道题，21 小时，1,152 帧，95 帧返工，最后 15 秒还是换了画风。开头改五轮、第二章试三种快慢、后四章 72 分钟铺满、渲 4K 时电脑重启。12 段循环片段、两张时间图、返工前后对照。", "image": "https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/cover.jpg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "zh-CN", "author": {"@id": "https://xiaochens.com/#person"}, "publisher": {"@id": "https://xiaochens.com/#person"}, "mainEntityOfPage": "https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/", "about": [{"@id": "https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/#video"}, {"@type": "SoftwareApplication", "name": "Codex"}, {"@type": "SoftwareApplication", "name": "Blender"}, {"@type": "SoftwareApplication", "name": "Claude Code"}, {"@type": "SoftwareApplication", "name": "Remotion"}]}, {"@type": "FAQPage", "@id": "https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/#faq", "mainEntity": [{"@type": "Question", "name": "《天工》是视频生成模型做的吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。GPT-6.3 Astra 写代码，在 Blender 里建模、打灯、架相机，再用 Cycles 逐帧算出来。1,152 帧，每秒 24 帧，4K。声音也是它自己做、自己混的。"}}, {"@type": "Question", "name": "21 个小时都在干活吗？", "acceptedAnswer": {"@type": "Answer", "text": "没有。12-15 16:53 开跑，12-16 13:59 结束，里面有很长时间在等云显卡：谷歌云上快的卡一直没货，它一边渲一边排队重试。"}}, {"@type": "Question", "name": "人做了什么，AI 做了什么？", "acceptedAnswer": {"@type": "Answer", "text": "我发了 249 条消息，录口播、手修粗剪、改稿、看片、想封面字、点发布。Claude Code 操作 1,561 次，claude -p 5 场 671 次，GPT-6.3 做这条片 17 场 1,464 次，跑《天工》主线程 3,166 次。"}}, {"@type": "Question", "name": "声音是真人的吗？", "acceptedAnswer": {"@type": "Answer", "text": "大部分是我录的。《天工》实测那一段，加上另外三处补的词和人名，是用这条录音克隆的。"}}, {"@type": "Question", "name": "花了多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "租显卡 338 元。Claude Code、claude -p 和 Codex 走的都是包月会员，不按次扣钱，这里不折算。谷歌云显卡没有单独统计。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "陈与小金 · 视频幕后", "item": "https://chenyuxiaojin.github.io/vibevideo/"}, {"@type": "ListItem", "position": 2, "name": "GPT-6.3 加 Blender，真能干翻视频模型吗？", "item": "https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/"}]}]}</script>
+<style>
+/* 版式沿用上一期:浅灰底 + 白卡片,系统字体,蓝色只给链接和「AI」标记;成片是 4:3 */
+:root {
+  --bg: #F2F2F4;
+  --panel: #FFFFFF;
+  --panel-2: #F0F1F4;
+  --line: #E2E2E6;
+  --ink: #1D1D1F;
+  --ink-2: #55555A;
+  --ink-3: #8A8A8F;
+  --accent: #0A66D6;
+  --sub: #8FB8F2;   /* 子 agent */
+  --warm: #E8A33D;  /* 我 / 人做的 */
+  --track: #C9CED6;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 8px 24px rgba(0, 0, 0, .05);
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+img, video { max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1, h2, h3 { text-wrap: balance; margin: 0; letter-spacing: -.01em; }
+h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.3; font-weight: 700; }
+h3 { font-size: 20px; line-height: 1.4; font-weight: 700; }
+p { margin: 0; }
+.num { font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 13px; color: var(--ink-3); }
+.lead { color: var(--ink-2); max-width: 38em; }
+.muted { color: var(--ink-3); font-size: 13px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 40px); padding-block: 0 96px; }
+
+.chapters { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.chapters .inner { max-width: 1120px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 40px); display: flex; overflow-x: auto; scrollbar-width: none; }
+.chapters a { flex: 1 0 auto; color: var(--ink-3); font-size: 12px; padding: 10px 12px; border-bottom: 2px solid transparent; white-space: nowrap; text-align: center; }
+.chapters a:hover, .chapters a.on { color: var(--ink); border-bottom-color: var(--accent); text-decoration: none; }
+
+section { padding-top: 88px; scroll-margin-top: 48px; }
+.sec-head { display: grid; gap: 12px; margin-bottom: 36px; }
+
+/* 开场 */
+.hero { padding-top: 56px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: start; }
+.hero h1 { font-size: clamp(30px, 4.2vw, 44px); line-height: 1.22; font-weight: 700; margin-top: 14px; }
+.hero h1 em { font-style: normal; color: var(--accent); }
+.hero .lead { margin-top: 18px; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin-top: 28px; background: var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+.stat { background: var(--panel); padding: 14px 14px 12px; min-width: 0; }
+.stat b { display: block; font-size: 24px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat b small { font-size: 13px; font-weight: 400; color: var(--ink-2); margin-left: 3px; }
+.stat span { font-size: 12px; color: var(--ink-3); }
+.stats.in { margin: 0 0 28px; }
+
+/* 开场右侧:点一段看画面 */
+.player { border-radius: 16px; background: var(--panel); box-shadow: var(--shadow); padding: 14px; display: grid; gap: 12px; }
+.player video, .player img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: #0B1220; }
+.p-cap { font-size: 13px; color: var(--ink-2); min-height: 4.8em; }
+.p-cap b { color: var(--ink); }
+.segbtns { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.segbtns button { width: 100%; height: 100%; font: 500 12px/1.3 var(--font); color: var(--ink-2); background: var(--panel-2); border: 1px solid transparent; border-radius: 8px; padding: 6px 2px; cursor: pointer; text-align: center; }
+.segbtns button b { display: block; font-size: 13px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.segbtns button:hover { color: var(--ink); }
+.segbtns button[aria-pressed="true"] { background: var(--panel); border-color: var(--accent); color: var(--ink); }
+.who { display: inline-grid; place-items: center; min-width: 22px; height: 18px; padding: 0 5px; border-radius: 999px; font: 600 10px/1 var(--font); }
+.who.me { background: var(--ink); color: var(--bg); }
+.who.ai { background: var(--accent); color: #fff; }
+.who.sub { background: var(--sub); color: #0A1A33; }
+
+/* 分工 */
+.share { display: grid; gap: 22px; border-radius: 16px; background: var(--panel); box-shadow: var(--shadow); padding: 22px clamp(14px, 2.6vw, 28px); }
+.sh-row { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; align-items: start; }
+.sh-lab { display: grid; gap: 2px; }
+.sh-lab .nm { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-2); }
+.sh-lab b { font-size: 30px; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.sh-lab b small { font-size: 14px; font-weight: 400; color: var(--ink-2); margin-left: 4px; }
+.sh-lab span.d { font-size: 12.5px; color: var(--ink-3); line-height: 1.5; }
+.units { display: flex; flex-wrap: wrap; gap: 3px; padding-top: 6px; }
+.units i { width: 10px; height: 10px; border-radius: 2px; }
+.sh-break { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 12.5px; color: var(--ink-2); }
+.sh-break b { font-weight: 600; color: var(--ink); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.models { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; background: var(--line); border-radius: 12px; overflow: hidden; margin-top: 18px; }
+.models > div { background: var(--panel); padding: 12px 14px; display: grid; gap: 2px; font-size: 13px; color: var(--ink-2); min-width: 0; }
+.models b { font-size: 14px; color: var(--ink); }
+
+/* 时间线卡片 */
+.days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.day { background: var(--panel); border-radius: 14px; box-shadow: var(--shadow); padding: 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.day .dt { font-size: 13px; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+.day h3 { font-size: 17px; }
+.day ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; font-size: 13.5px; color: var(--ink-2); line-height: 1.6; }
+.day img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: #0B1220; }
+.day img.wave { object-fit: contain; padding: 0 6px; }
+.day.night { background: #0E1626; color: #E8ECF4; }
+.day.night h3 { color: #fff; }
+.day.night ul { color: #B9C3D6; }
+.day.night .dt { color: #8FB8F2; }
+
+/* 稿子 10 版 */
+.drafts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.dr { background: var(--panel); border-radius: 12px; box-shadow: var(--shadow); padding: 12px 14px; display: grid; gap: 4px; align-content: start; min-width: 0; border-top: 3px solid var(--track); }
+.dr.g { border-top-color: #34A853; }
+.dr.c { border-top-color: var(--accent); }
+.dr .v { font-weight: 700; font-size: 18px; font-variant-numeric: tabular-nums; }
+.dr .by { font-size: 12px; color: var(--ink-3); }
+.dr p { font-size: 13px; color: var(--ink-2); line-height: 1.55; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 8px; border-radius: 2px; display: inline-block; }
+
+/* 剪辑:时长漏斗 */
+.chart { border-radius: 16px; background: var(--panel); box-shadow: var(--shadow); padding: 20px clamp(14px, 2.4vw, 24px) 18px; }
+.chart-h { display: flex; justify-content: space-between; align-items: baseline; gap: 12px 20px; flex-wrap: wrap; margin-bottom: 14px; }
+.chart-h h3 { font-size: 18px; }
+.funnel { display: grid; gap: 10px; }
+.fn { display: grid; grid-template-columns: 150px minmax(0, 1fr) 64px; gap: 12px; align-items: center; font-size: 13px; }
+.fn .lab { color: var(--ink-2); line-height: 1.35; }
+.fn .lab small { display: block; color: var(--ink-3); font-size: 11.5px; }
+.fn .bar { position: relative; height: 24px; background: var(--bg); border-radius: 4px; overflow: hidden; display: flex; }
+.fn .bar i { display: block; height: 100%; }
+.fn .t { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.wavebox { margin-top: 20px; background: #0E1626; border-radius: 10px; padding: 10px 12px; }
+.wavebox img { display: block; width: 100%; height: 72px; object-fit: fill; }
+.wavebox p { color: #B9C3D6; font-size: 12px; margin-top: 6px; }
+.pauses { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; background: var(--line); border-radius: 12px; overflow: hidden; margin-top: 18px; }
+.pauses > div { background: var(--panel); padding: 12px; display: grid; gap: 6px; font-size: 13px; color: var(--ink-2); min-width: 0; }
+.pauses b { font-size: 20px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.pauses .fr { display: flex; gap: 2px; flex-wrap: wrap; }
+.pauses .fr i { width: 6px; height: 14px; border-radius: 1px; background: var(--accent); opacity: .75; }
+
+/* 一晚:甘特 */
+.gantt-scroll { overflow-x: auto; }
+.gantt { min-width: 760px; display: grid; grid-template-columns: 140px minmax(0, 1fr); row-gap: 6px; column-gap: 12px; }
+.g-lab { font-size: 12.5px; color: var(--ink-2); align-self: center; line-height: 1.3; }
+.g-lab small { display: block; color: var(--ink-3); font-size: 11px; }
+.g-lab.sm { font-size: 11.5px; color: var(--ink-3); padding-left: 10px; }
+.g-track { position: relative; height: 24px; background: var(--bg); border-radius: 4px; }
+.g-track.sm { height: 12px; }
+.g-b { position: absolute; top: 3px; bottom: 3px; border-radius: 3px; font-size: 11px; line-height: 18px; padding: 0 6px; white-space: nowrap; overflow: hidden; color: #0A1A33; }
+.g-track.sm .g-b { top: 2px; bottom: 2px; padding: 0; }
+.g-b.main { background: var(--accent); color: #fff; }
+.g-b.sub { background: var(--sub); }
+.g-b.fix { background: #E5484D; color: #fff; }
+.g-b.ren { background: var(--track); }
+.g-mark { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--ink); }
+.g-axis { position: relative; height: 18px; }
+.g-axis span { position: absolute; transform: translateX(-50%); font-size: 11px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+
+.mainlog { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 18px; margin-top: 28px; }
+.mainlog > div { border-top: 2px solid var(--accent); padding-top: 12px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.mainlog .t { font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.mainlog p { font-size: 14px; color: var(--ink-2); }
+.mainlog .fig { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* 12 段 */
+.segs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px 14px; }
+.seg { display: grid; gap: 6px; align-content: start; min-width: 0; }
+.seg .v { position: relative; }
+.seg .v video, .seg .v img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: #0B1220; }
+.seg .n { position: absolute; left: 6px; top: 6px; font: 600 11px/1 var(--font); padding: 4px 6px; border-radius: 4px; background: rgba(255, 255, 255, .92); color: var(--ink); }
+.seg .pol { position: absolute; right: 6px; top: 6px; font: 600 10.5px/1 var(--font); padding: 4px 6px; border-radius: 4px; background: var(--accent); color: #fff; }
+.seg h4 { margin: 0; font-size: 14px; line-height: 1.45; font-weight: 700; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.seg h4 span { font-size: 11.5px; font-weight: 400; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.seg p { font-size: 13px; line-height: 1.6; color: var(--ink-2); }
+.seg .m { font-size: 11.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.stripfig { margin-top: 36px; }
+figure { margin: 0; min-width: 0; }
+figure img { display: block; width: 100%; border-radius: 6px; border: 1px solid var(--line); background: #0B1220; }
+figcaption { font-size: 13px; color: var(--ink-3); margin-top: 6px; line-height: 1.55; }
+figcaption b { color: var(--ink); font-weight: 600; }
+
+/* 自查 */
+.pits { display: grid; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
+.pit { display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px; padding: 14px 20px; background: var(--panel); border-top: 1px solid var(--line); font-size: 14px; }
+.pit:first-child { border-top: 0; }
+.pit .tm { color: var(--ink-3); font-size: 12.5px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.pit .a { color: var(--ink-2); }
+.pit-h { background: var(--panel-2); font-size: 12px; color: var(--ink-3); padding-block: 10px; }
+.cards2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+
+/* 返修 */
+.ab { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.ab figure img { aspect-ratio: 4 / 3; object-fit: cover; }
+.fixes { display: grid; gap: 0; border-top: 1px solid var(--line); margin-top: 28px; }
+.fixes > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.fixes q { color: var(--ink); quotes: "「" "」"; }
+.fixes .a { color: var(--ink-2); }
+.fixes .t { display: block; color: var(--ink-3); font-size: 12px; font-variant-numeric: tabular-nums; }
+
+/* 发布 */
+.pub { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.pub figure img { aspect-ratio: 16 / 9; object-fit: cover; }
+.pub ul { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; color: var(--ink-2); font-size: 14.5px; }
+.pub ul b { color: var(--ink); }
+
+/* 原话 */
+.said { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.said > div { display: grid; grid-template-columns: 92px minmax(0, 1fr) minmax(0, 1fr); gap: 18px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.said .t { color: var(--ink-3); font-size: 12.5px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.said q { color: var(--ink); quotes: "「" "」"; }
+.said .a { color: var(--ink-2); }
+
+.takeaways { display: grid; }
+.tk { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 20px; padding: 26px 0; border-top: 1px solid var(--line); }
+.tk:last-child { border-bottom: 1px solid var(--line); }
+.tk .n { font-weight: 700; font-size: 40px; line-height: 1; color: var(--ink-3); }
+.tk h3 { font-size: 22px; margin-bottom: 8px; }
+.tk p { color: var(--ink-2); max-width: 46em; }
+
+.faq { display: grid; border-top: 1px solid var(--line); }
+.faq > div { padding: 20px 0; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+.faq h3 { font-size: 18px; }
+.faq p { color: var(--ink-2); max-width: 46em; }
+footer { margin-top: 64px; display: grid; gap: 8px; font-size: 13px; color: var(--ink-3); max-width: 60em; }
+
+#tip { position: fixed; z-index: 20; pointer-events: none; background: #1D1D1F; color: #fff; font-size: 12.5px; line-height: 1.5; padding: 7px 10px; border-radius: 6px; box-shadow: 0 6px 20px rgba(0, 0, 0, .25); max-width: 280px; }
+
+@media (max-width: 900px) {
+  .hero, .pub { grid-template-columns: 1fr; }
+  .days { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .segs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .drafts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mainlog { grid-template-columns: 1fr 1fr; }
+  .models { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .segbtns { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .sh-row { grid-template-columns: 1fr; gap: 8px; }
+  .units i { width: 8px; height: 8px; }
+  .days, .cards2, .mainlog, .ab { grid-template-columns: 1fr; }
+  .segs { gap: 18px 10px; }
+  .fn { grid-template-columns: 96px minmax(0, 1fr) 52px; gap: 8px; }
+  .pauses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pit { grid-template-columns: 1fr; gap: 4px; }
+  .pit-h { display: none; }
+  .fixes > div, .said > div { grid-template-columns: 1fr; gap: 4px; }
+  .tk { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (max-width: 900px) { .models > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (max-width: 620px) { .pauses > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<nav class="chapters" aria-label="章节">
+  <div class="inner">
+    <a href="#top">开场</a>
+    <a href="#share">分工</a>
+    <a href="#days">时间线</a>
+    <a href="#tiangong">21 小时</a>
+    <a href="#voice">口播</a>
+    <a href="#wave">一天铺满</a>
+    <a href="#rhythm">开头和节奏</a>
+    <a href="#segs">12 段画面</a>
+    <a href="#fix">看片返修</a>
+    <a href="#pits">翻车</a>
+    <a href="#pub">发布</a>
+    <a href="#said">我说过的话</a>
+    <a href="#faq">问答</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<header class="hero" id="top">
+  <div>
+    <div class="eyebrow"><a href="../" style="color:inherit">陈与小金 · 视频幕后</a> · 2026.12.12 – 12.17</div>
+    <h1>让 AI 写代码造一条 48 秒的片子，<em>它跑了 21 小时</em></h1>
+    <p class="lead">成片《GPT-6.3 加 Blender，真能干翻视频模型吗？》，11 分 59 秒，4:3。片子里那条 48 秒的《天工》，是我出一道题，GPT-6.3 自己建模、打灯、配声音，从下午跑到第二天下午。它收尾的那天，另外几个 AI 在给这条片铺画面：上午 11 点改开头，18:38 整片第一次铺满。</p>
+    <div class="stats">
+      <div class="stat"><b>249<small>条</small></b><span>我发的消息</span></div>
+      <div class="stat"><b>1,561<small>次</small></b><span>Claude Code 操作</span></div>
+      <div class="stat"><b>17<small>场</small></b><span>GPT-6.3 剪口播、做画面、配乐、修接缝</span></div>
+      <div class="stat"><b>21<small>小时</small></b><span>《天工》从开跑到出片</span></div>
+    </div>
+  </div>
+  <div class="player">
+    <video id="pv" src="clips/s6.mp4" poster="clips/s6.jpg" muted loop playsinline preload="none" width="640" height="480" aria-label="成片片段"></video>
+    <p class="p-cap" id="pcap"></p>
+    <ol class="segbtns" id="segbtns" aria-label="12 段画面,点一段看"></ol>
+  </div>
+</header>
+
+<section id="share">
+  <div class="sec-head">
+    <div class="eyebrow">分工</div>
+    <h2>我出题、录音、挑毛病，两家 AI 动手</h2>
+    <p class="lead">这期动手的 AI 有两家。Claude Code 负责查资料、派活、看片、收活；GPT-6.3 在 Codex 里跑《天工》、剪口播、做大半画面、配乐和修接缝。我亲手做的：录口播、在达芬奇里修粗剪、改《天工》那段稿子、看片、调封面、点发布。</p>
+  </div>
+  <div class="share">
+    <div class="sh-row">
+      <div class="sh-lab"><span class="nm"><i class="who me">我</i>我</span><b>249<small>条消息</small></b><span class="d">定选题和标题、录口播、手修粗剪、改稿、看片挑毛病、想封面字、点发布</span></div>
+      <div class="units" data-n="249" data-c="var(--ink)"></div>
+    </div>
+    <div class="sh-row">
+      <div class="sh-lab"><span class="nm"><i class="who ai">CC</i>Claude Code</span><b>1,561<small>次操作</small></b><span class="d">13 段对话：查事实、写稿、盯渲染、租显卡、克隆补音、派活收活、章节卡、修抽搐、4K 渲染、封面、发布填表</span></div>
+      <div>
+        <div class="units" data-n="1561" data-c="var(--accent)"></div>
+        <div class="sh-break"><span>跑命令<b>1,197</b></span><span>读文件<b>174</b></span><span>操作浏览器<b>65</b></span><span>写和改文件<b>62</b></span><span>派活和沟通<b>5</b></span><span>操作达芬奇<b>1</b></span><span>其他<b>57</b></span></div>
+      </div>
+    </div>
+    <div class="sh-row">
+      <div class="sh-lab"><span class="nm"><i class="who sub">-p</i>claude -p</span><b>671<small>次操作</small></b><span class="d">5 场无人值守：开头第一版、《天工》实测一章做了两回、最后一章、封面墙</span></div>
+      <div>
+        <div class="units" data-n="671" data-c="var(--sub)"></div>
+        <div class="sh-break"><span>跑命令<b>472</b></span><span>读文件<b>132</b></span><span>写和改文件<b>60</b></span><span>派活<b>1</b></span><span>其他<b>6</b></span></div>
+      </div>
+    </div>
+    <div class="sh-row">
+      <div class="sh-lab"><span class="nm"><i class="who" style="background:var(--warm);color:#2A1A00">GPT</i>Codex · 做这条片</span><b>1,464<small>次操作</small></b><span class="d">17 场无人值守：剪口播 1、开头 5、第二章 4、试 4:3 1、另外四章各 1、配乐音效 1、接缝 1</span></div>
+      <div class="units" data-n="1464" data-c="var(--warm)"></div>
+    </div>
+    <div class="sh-row">
+      <div class="sh-lab"><span class="nm"><i class="who" style="background:var(--warm);color:#2A1A00">GPT</i>Codex · 跑《天工》</span><b>3,166<small>次操作</small></b><span class="d">一场对话从头跑到尾，只数它的主线程；它自己还派了 11 个子 agent，没算进来</span></div>
+      <div class="units" data-n="3166" data-c="var(--warm)"></div>
+    </div>
+    <div class="models">
+      <div><b>GPT-6.3 Astra</b>《天工》用持续模式，做画面用 xhigh 档</div>
+      <div><b>Fable 5.2</b>Claude Code 选题到前四章；开头第一版</div>
+      <div><b>Opus 5.5</b>Claude Code 后半程；三章画面里的 claude -p</div>
+      <div><b>Lyria 3.5</b>7 段配乐</div>
+      <div><b>Fish drama-3</b>《天工》那段的克隆音</div>
+    </div>
+    <p class="muted">一格 = 10 次（我那行是 10 条）。一次「操作」指 AI 用一次工具，比如跑一条命令、读一个文件。统计范围：12-12 到 12-17 首发为止，13 段对话（工具调用里提到本期文件 ≥3 次，再人工剔掉 3 段无关的），连同它们派出去的 5 个子 agent（15 次）。claude -p 和 Codex 单列，Codex 的次数从它自己的运行记录里数。其中 12-15 夜里那段对话，前一半在整理视频工作台，没法拆开，一起算了。不含发布后的归档，也不含做这个幕后页的对话。</p>
+  </div>
+</section>
+
+<section id="days">
+  <div class="sec-head">
+    <div class="eyebrow">时间线</div>
+    <h2>12-12 换题，12-17 首发</h2>
+    <p class="lead">按对话记录、运行记录和工程提交排出来。前两天在换题、磨稿、录音，画面基本是 12-16 一天做的。</p>
+  </div>
+  <div class="days">
+    <article class="day">
+      <span class="dt">12-12</span>
+      <h3>GPT-6.3 刚发，换到这条</h3>
+      <img src="clips/s1.jpg" alt="成片画面:线稿车灯" loading="lazy" width="640" height="480">
+      <ul>
+        <li>手里有一份讲「AI 写代码做三维」的旧稿，案例都是上一代模型的</li>
+        <li>让 6.3 重做旧稿里的电子管，一直报「模型已满载」，当天没出片</li>
+      </ul>
+    </article>
+    <article class="day">
+      <span class="dt">12-13</span>
+      <h3>推倒旧稿，当晚录音</h3>
+      <img class="wave" src="img/wave.png" alt="成片口播的波形" loading="lazy" width="1600" height="200" style="background:#0E1626">
+      <ul>
+        <li>电子管跑完了，像个发红的玻璃蛋。我说「都好差喔」，淘汰</li>
+        <li>定标题、按「话题、事件、现象、观点、转折」重写稿子</li>
+        <li>20:38 开录，18 分 19 秒，只有声音</li>
+      </ul>
+    </article>
+    <article class="day">
+      <span class="dt">12-15 下午</span>
+      <h3>出《天工》这道题</h3>
+      <img src="clips/s5.jpg" alt="《天工》:墨线从书页立起" loading="lazy" width="640" height="480">
+      <ul>
+        <li>原来的宝船题出来很普通，我要「天工开物一样的那种」</li>
+        <li>16:53 正式开跑，19:38 开始渲 4K</li>
+        <li>20:40 发现采样不够，打断重来</li>
+      </ul>
+    </article>
+    <article class="day night">
+      <span class="dt">12-15 夜里</span>
+      <h3>开头第一版、剪口播</h3>
+      <img src="clips/s2.jpg" alt="成片画面:白模车" loading="lazy" width="640" height="480">
+      <ul>
+        <li>claude -p 用 37 分钟做出开头 36 秒</li>
+        <li>口播它剪得不好；换 GPT-6.3 剪了一版，我再在达芬奇里手修开头</li>
+      </ul>
+    </article>
+    <article class="day">
+      <span class="dt">12-16 白天</span>
+      <h3>《天工》出片，前四章做完</h3>
+      <img src="clips/s6.jpg" alt="《天工》:云海上的织机" loading="lazy" width="640" height="480">
+      <ul>
+        <li>上午租显卡，最多 16 台一起渲；14:00 出片</li>
+        <li>开头改了 5 轮，第二章改了 4 轮</li>
+        <li>15:34 定成 4:3</li>
+      </ul>
+    </article>
+    <article class="day">
+      <span class="dt">12-16 17:26 – 18:38</span>
+      <h3>后四章同时开工</h3>
+      <img src="clips/s11.jpg" alt="成片画面:隔墙摆家具" loading="lazy" width="640" height="480">
+      <ul>
+        <li>两个 Codex、两个 claude -p，一人一章，各在一份工程副本里</li>
+        <li>18:38 整片第一次铺满，11 分 42 秒</li>
+      </ul>
+    </article>
+    <article class="day">
+      <span class="dt">12-16 晚上</span>
+      <h3>看片返修、配乐</h3>
+      <img src="clips/s9.jpg" alt="成片画面:两个画风并排" loading="lazy" width="640" height="480">
+      <ul>
+        <li>加片头和章节停顿、换真封面、修抽搐</li>
+        <li>《天工》那段我改稿，重新克隆、重做画面</li>
+        <li>GPT-6.3 配乐，再查 509 处接缝</li>
+      </ul>
+    </article>
+    <article class="day">
+      <span class="dt">12-17</span>
+      <h3>4K、封面、首发</h3>
+      <img src="cover.jpg" alt="封面:视频模型有对手了？" loading="lazy" width="1280" height="720" style="object-fit:contain">
+      <ul>
+        <li>半夜渲 4K，电脑重启一次，从头再来</li>
+        <li>封面字和标题是我自己想的</li>
+        <li>17:28 首发；其余平台 12-23</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="tiangong">
+  <div class="sec-head">
+    <div class="eyebrow">《天工》实测</div>
+    <h2>48 秒，1,152 帧，21 小时</h2>
+    <p class="lead">书页上的墨线立起来，长成云海上的织机，镜头钻进一根丝，织出金龙，锦缎铺成山河，再退回书里。一镜到底，4K，配乐和音效也是它自己做的。出题之后画面和声音我都没管，我管的是催进度、要画质、找显卡。</p>
+  </div>
+  <figure class="stripfig" style="margin:0 0 28px"><img src="img/tiangong-strip.jpg" alt="《天工》每 3 秒一帧" loading="lazy" width="1920" height="268"><figcaption><b>《天工》每 3 秒一帧</b>　从左到右、从上到下。第二行第三格起画风就变了。</figcaption></figure>
+  <div class="chart">
+    <div class="chart-h"><h3>21 小时花在哪</h3><div class="legend"><span><i class="sw" style="background:var(--accent)"></i>GPT-6.3 干活</span><span><i class="sw" style="background:var(--track)"></i>租的显卡在渲</span><span><i class="sw" style="background:#E5484D"></i>白干了</span></div></div>
+    <div class="gantt-scroll"><div class="gantt" id="gantt1"></div></div>
+    <p class="muted" style="margin-top:10px">时间取自运行记录和对话，悬停或聚焦色块看说明。</p>
+  </div>
+  <div class="chart" style="margin-top:16px">
+    <div class="chart-h"><h3>渲好了多少帧（一共 1,152）</h3></div>
+    <div class="funnel" id="frames"></div>
+    <p class="muted" style="margin-top:12px">从 12-15 晚上 21:25 渲到第二天 11:41，14 个小时渲了六成；租的卡进场以后，1 小时 14 分钟渲完剩下四成。</p>
+  </div>
+  <div class="mainlog">
+    <div><span class="t">12-15 下午</span><span class="fig">312 张测试图</span><p>正式渲之前先渲小样自己看：嫌一根经线太光滑、织口的金线像金属环，改成多股细丝；龙爪也重调。渲完一共翻了 312 张。</p></div>
+    <div><span class="t">12-15 20:41 – 21:25</span><span class="fig">3 分多 → 1 分半</span><p>我要画质，它就去找时间花在哪。最重的一帧算 48 次采样要 60 秒，关掉晨雾只要 16 秒。它留下晨雾，换了一种算法，每帧时间砍了一半。</p></div>
+    <div><span class="t">12-15 夜 – 12-16 上午</span><span class="fig">95 帧返工</span><p>46 帧是采样没算够，我要画质，停掉重来；另外 49 帧运动模糊不对，是它自己查出来的。下面这组是第 158 帧返工前后，放大到原尺寸肉眼也几乎分不出。</p></div>
+  </div>
+  <div class="ab" style="margin-top:28px">
+    <figure><img src="img/f158-old.jpg" alt="第 158 帧返工前" loading="lazy" width="800" height="600"><figcaption><b>第 158 帧 · 返工前</b>　时间到了就停，最少的地方只算了 14 次。</figcaption></figure>
+    <figure><img src="img/f158-new.jpg" alt="第 158 帧返工后" loading="lazy" width="800" height="600"><figcaption><b>返工后</b>　算满它自己定的标准，单帧 133 秒。</figcaption></figure>
+  </div>
+  <div class="ab" style="margin-top:20px">
+    <figure><img src="img/tg-391.jpg" alt="《天工》前 30 秒的写实织机" loading="lazy" width="800" height="600"><figcaption><b>前 30 秒</b>　像实拍。</figcaption></figure>
+    <figure><img src="img/tg-418.jpg" alt="《天工》最后 15 秒的沙盘山水" loading="lazy" width="800" height="600"><figcaption><b>最后 15 秒</b>　像沙盘。每一帧都查过，前后不是一个画风，它没觉得有问题。</figcaption></figure>
+  </div>
+  <p class="muted" style="margin-top:14px">我看完第一句话是「怎么感觉是2个风格」。Claude Code 给了三条路：花钱重渲后 15 秒、只用前 30 秒、原样放并在片子里点破。我选第三条，这个毛病就成了片子里最有用的一段实测。</p>
+</section>
+
+<section id="voice">
+  <div class="sec-head">
+    <div class="eyebrow">口播</div>
+    <h2>18 分 19 秒 → 11 分 59 秒</h2>
+    <p class="lead">先往下剪，再往上补。录的时候《天工》还没跑，那一段是空的，等结果出来才用我这条录音克隆出声音补进去。</p>
+  </div>
+  <div class="chart">
+    <div class="chart-h"><h3>每一步之后有多长</h3><div class="legend"><span><i class="sw" style="background:#B4BAC6"></i>原始录音</span><span><i class="sw" style="background:var(--accent)"></i>往下剪</span><span><i class="sw" style="background:var(--warm)"></i>往上补</span></div></div>
+    <div class="funnel" id="funnel"></div>
+  </div>
+  <div class="fixes">
+    <div><span><span class="t">claude -p 剪的</span>停顿一律压到 0.6 秒</span><span class="a">我听完说剪得不好。以前几次剪口播我提过一套标准，散在旧日志里，它没读到。当晚把标准整理成一个剪口播的 skill 加脚本。</span></div>
+    <div><span><span class="t">GPT-6.3 剪的</span>按意思给停顿，18 分钟剪完</span><span class="a">92 段，30 处拿不准的染成黄色让我听。比上一版强很多，我还是觉得有的没剪到、有的剪过了。</span></div>
+    <div><span><span class="t">我剪的</span>只动开头</span><span class="a">装进达芬奇手修。它把我念的「单词」两个字删了，我又要了回来：那是占位，我不会念的英文，后面用克隆音替。</span></div>
+    <div><span><span class="t">克隆音补的</span>4 处，第一版共约 1 分 58 秒</span><span class="a">音色只用这条片自己的录音建。先补 Cycles、博主名这几个词和《天工》整段；晚上我把《天工》那段改短，58 句变 33 句，重新克隆。</span></div>
+  </div>
+</section>
+
+<section id="wave">
+  <div class="sec-head">
+    <div class="eyebrow">一天铺满</div>
+    <h2>12-16：上午改开头，傍晚整片铺满</h2>
+    <p class="lead">前四章一章一章做，每章我看过再往下。方向稳了，后四章同时派出去：两个 Codex、两个 claude -p，各拿一份工程副本，互不碰。</p>
+  </div>
+  <div class="stats in">
+    <div class="stat"><b>21<small>场</small></b><span>这天开的无人值守（Codex 17 + claude -p 4）</span></div>
+    <div class="stat"><b>72<small>分钟</small></b><span>后四章从开工到整片预览</span></div>
+    <div class="stat"><b>83<small>条</small></b><span>这天我发的消息</span></div>
+    <div class="stat"><b>795<small>次</small></b><span>这天 Claude Code 操作</span></div>
+  </div>
+  <div class="chart">
+    <div class="chart-h"><h3>12-16 这一天</h3><div class="legend"><span><i class="sw" style="background:var(--warm)"></i>Codex · GPT-6.3</span><span><i class="sw" style="background:var(--sub)"></i>claude -p</span><span><i class="sw" style="background:var(--accent)"></i>Claude Code</span></div></div>
+    <div class="gantt-scroll"><div class="gantt" id="gantt2"></div></div>
+    <p class="muted" style="margin-top:10px">时间取自每场运行记录的首末时间。Codex 剪口播那场在凌晨 00:09–00:28，图上没画。</p>
+  </div>
+  <div class="drafts" style="margin-top:28px">
+    <div class="dr" style="border-top-color:var(--warm)"><span class="v">1 官方片</span><span class="by">claude -p 起稿 · Codex 5 轮</span><p>开头 33 秒。12:49 我说「没啥问题」。</p></div>
+    <div class="dr" style="border-top-color:var(--warm)"><span class="v">2 能做到什么</span><span class="by">Codex 4 轮</span><p>太快、太慢、差不多、修卡顿。</p></div>
+    <div class="dr" style="border-top-color:var(--warm)"><span class="v">3 凭什么</span><span class="by">Codex 1 轮 · 17 分钟</span><p>红车、隧道、摄影棚都在本机用 Blender 真渲。</p></div>
+    <div class="dr" style="border-top-color:var(--warm)"><span class="v">4 6.2 对 6.3</span><span class="by">Codex 1 轮 · 18 分钟</span><p>同一批题，两代模型的画面对着放。</p></div>
+    <div class="dr" style="border-top-color:var(--warm)"><span class="v">5 天花板</span><span class="by">Codex 1 轮 · 22 分钟</span><p>四章里第一个交活，一次过。</p></div>
+    <div class="dr c"><span class="v">6 《天工》实测</span><span class="by">claude -p 3 轮，又重做 1 次</span><p>头两版大半屏是空的；我改稿后整章重来。</p></div>
+    <div class="dr" style="border-top-color:var(--warm)"><span class="v">7 建世界 对 画像素</span><span class="by">Codex 2 轮</span><p>第一版拿错了一条素材，见「翻车」。</p></div>
+    <div class="dr c"><span class="v">8 怎么选</span><span class="by">claude -p 2 轮</span><p>第一版有两段画面停了 9 秒和 13 秒，打回。</p></div>
+  </div>
+</section>
+
+<section id="rhythm">
+  <div class="sec-head">
+    <div class="eyebrow">开头和节奏</div>
+    <h2>开头改五轮，第二章试三种快慢</h2>
+    <p class="lead">开头 33 秒定下来的做法，后面每一章都照着用。第二章再试出一个节奏：变化可以勤，换场面要少。</p>
+  </div>
+  <div class="drafts">
+    <div class="dr"><span class="v">第 1 轮</span><span class="by">Codex · 12 分钟</span><p>原来三样东西挤一屏。改成说到谁谁占满，车头格栅的竖条直接变成琴键。</p></div>
+    <div class="dr"><span class="v">第 2 轮</span><span class="by">9 分钟</span><p>去掉「实拍」这类字牌。钢柱扫成线框，端面亮成车灯，再收成一行代码。</p></div>
+    <div class="dr"><span class="v">第 3 轮</span><span class="by">11 分钟</span><p>我说 700 帧往后没变化。12 格静图拿掉，换成滑钮长成网格球。</p></div>
+    <div class="dr"><span class="v">第 4 轮</span><span class="by">8 分钟</span><p>整页网页先亮个相，再推到那一句重点上。我嫌推太快，又改成停一秒多。</p></div>
+    <div class="dr"><span class="v">第 5 轮</span><span class="by">8 分钟</span><p>同一个「打一行代码」用了两次，留第一次，第二次换画法。</p></div>
+  </div>
+  <div class="chart" style="margin-top:28px">
+    <div class="chart-h"><h3>第二章：平均多久变一次画面</h3></div>
+    <div class="funnel" id="beat"></div>
+    <p class="muted" style="margin-top:12px">第一版 21 次变化，约 20 次都是整个画面变形成另一个东西。第三版每组里还跟着口播换重点，变形只留 4 次。第四版没动画面，只修卡顿：原片被随意拉长压短，同一帧顶好几帧，几乎不动的相邻帧从 65 对降到 13 对。</p>
+  </div>
+  <figure class="stripfig"><img src="img/samples.jpg" alt="同一辆车算 1、4、16、64 次光线的画面" loading="lazy" width="1600" height="300"><figcaption><b>第三章的真渲染</b>　同一辆车，每个像素算 1 次、4 次、16 次、64 次光线。口播说「算得越多，画面越干净」，画面就是这么算出来的。</figcaption></figure>
+</section>
+
+<section id="segs">
+  <div class="sec-head">
+    <div class="eyebrow">12 段画面</div>
+    <h2>只放我们自己算出来的</h2>
+    <p class="lead">片子里还有官方片和两位油管博主的演示画面，那是别人的，这里不放。下面 12 段是这条片自己用代码画的，或者用 Blender 渲的。</p>
+  </div>
+  <div class="segs" id="segwall"></div>
+</section>
+
+<section id="fix">
+  <div class="sec-head">
+    <div class="eyebrow">看片返修</div>
+    <h2>整片铺满之后，我又看了三遍</h2>
+    <p class="lead">18:38 第一次能从头看到尾。后面这四个小时都在改我看出来的问题。</p>
+  </div>
+  <div class="fixes" style="margin-top:0">
+    <div><span><span class="t">12-16 18:59</span><q>每一段的切分你没有留一个气口啊，标题出来你就直接说了</q></span><span class="a">每章第一句前多停 1.2 秒；像素小人片头放到开头之后，停 3 秒。全片多了 11.4 秒。</span></div>
+    <div><span><span class="t">12-16 18:59</span><q>这个内容是没有封面的，你可以不放内容，但我需要它们的封面</q></span><span class="a">第二章那面视频墙原来是空格子。从 YouTube 下了 886 张标题带 GPT-6.3 的真封面填进去。</span></div>
+    <div><span><span class="t">12-16 19:57</span><q>我看到画面之间有很多抽搐</q></span><span class="a">我猜是人物变速。它量完说不是：镜头慢慢移时，位置被取整到整像素，每三四帧停一下。换了移动方式，又补了几段素材。</span></div>
+    <div><span><span class="t">12-16 19:57</span><q>渲染显卡那一块，里面的很多画面特别糊</q></span><span class="a">原来是把小截图放大。整章按我改的新稿重做，全换成《天工》4K 原片里的帧，48 秒原片完整放一遍。</span></div>
+    <div><span><span class="t">12-16 22:37</span><q>接缝的有问题，还有上一段的残留，除了这一个，整体的全部排查一下</q></span><span class="a">我指的是第 1071 帧。GPT-6.3 查了 509 处接缝，去重后逐帧看了 7,558 帧。</span></div>
+  </div>
+  <div class="chart" style="margin-top:28px">
+    <div class="chart-h"><h3>全片还有多少处抽搐</h3></div>
+    <div class="funnel" id="jit"></div>
+    <p class="muted" style="margin-top:12px">最后剩的 79 处里，33 处是像素片头片尾，本来就一格一格跳。</p>
+  </div>
+  <figure class="stripfig"><img src="img/seam.jpg" alt="摄影棚那段接缝修前修后" loading="lazy" width="956" height="438"><figcaption><b>其中一处接缝</b>　加了章节停顿之后，这段素材没跟着挪，提前 36 帧就开始放：章节卡一撤，画板已经翻开一半。修后从头放。</figcaption></figure>
+</section>
+
+<section id="pits">
+  <div class="sec-head">
+    <div class="eyebrow">翻车</div>
+    <h2>渲染、租卡、清文件，都出过事</h2>
+  </div>
+  <div class="pits">
+    <div class="pit pit-h"><span>时间</span><span>出了什么事</span><span>怎么处理的</span></div>
+    <div class="pit"><span class="tm">12-15 19:42</span><span>第一次正式渲，每帧到点就停。它自己定的下限是 48 次采样，最重的一帧只算了 14 次</span><span class="a">我说「画质优先于时间」。停掉重来，只留下达标的 31 帧。</span></div>
+    <div class="pit"><span class="tm">12-16 10:29</span><span>让我的电脑也帮着渲。Blender 一开占 24G 内存，电脑一共 36G，我感觉要卡死了</span><span class="a">停掉。一帧测试渲了 4 分钟还没出结果，成片里我这台电脑一帧没出力。</span></div>
+    <div class="pit"><span class="tm">12-16 11:36</span><span>租来的机器要重启才能登录，8 台关机的那一下，显卡被别人租走了</span><span class="a">空机器释放，重新租。耽误约 30 分钟。</span></div>
+    <div class="pit"><span class="tm">12-16 12:55</span><span>帧收齐了，机器没关</span><span class="a">Claude Code 等整个任务结束才去关，14:10 才全部关完，16 台白转了约一小时。它自己认了这笔。</span></div>
+    <div class="pit"><span class="tm">12-16 17:32</span><span>后四章同时开工 6 分钟，我这边对话一断，四路全跟着停</span><span class="a">改成独立的后台进程，接着原来的进度跑，之后再断也不影响。</span></div>
+    <div class="pit"><span class="tm">12-16 18:09</span><span>第七章讲「视频模型是画像素」，配的船队却是 Blender 渲的，意思正好反了</span><span class="a">Claude Code 查文件信息查出来的，打回，换成我以前用视频模型生成的镜头。</span></div>
+    <div class="pit"><span class="tm">12-16 19:26</span><span>我要看刚渲好的整片，它清中间文件时一起删了</span><span class="a">重渲一遍。</span></div>
+    <div class="pit"><span class="tm">12-17 01:30</span><span>4K 渲了 70 多分钟，电脑重启，一块都没存下</span><span class="a">每块从 1,500 帧改成 500 帧，断了也只丢一块。43 块 21 分钟渲完；拼的时候又掉了最后 5 帧，改脚本重拼。电脑为什么重启没查出来。</span></div>
+  </div>
+</section>
+
+<section id="pub">
+  <div class="sec-head">
+    <div class="eyebrow">发布</div>
+    <h2>AI 出了十几张封面，最后用的是我想的那句</h2>
+  </div>
+  <div class="pub">
+    <figure><img src="cover.jpg" alt="封面:视频模型有对手了？" loading="lazy" width="1280" height="720"><figcaption><b>封面</b>　底图按我的照片生成，手里托着《天工》那台织机，一半线框一半实木。</figcaption></figure>
+    <ul>
+      <li><b>先让 AI 扮观众</b>：5 个模拟观众看标题，「真能干翻视频模型吗」没有一个点。</li>
+      <li><b>底图</b>：第一批 3 张动作和内容没关系，重出 6 张，我挑了托织机那张。</li>
+      <li><b>封面字</b>：Claude Code 来问我想要什么方向，我说该它来发散。它做了 11 张，我说「都太傻了，这些」。又做 4 张，我自己给了一句：视频模型，有对手了？</li>
+      <li><b>标题</b>：我定「AI 做视频的上限又被刷新了」。</li>
+      <li><b>首发</b>：AI 传片、填标题简介，封面它传了三次都没换上，我自己点的，定时 12-17 17:28。其余平台 12-23 发，发布键也是我点。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="said">
+  <div class="sec-head">
+    <div class="eyebrow">我说过的话</div>
+    <h2>改变了片子的那几句</h2>
+    <p class="lead">249 条里有些只是问一句「咋样」「进度」。改了片子的是下面这些。</p>
+  </div>
+  <div class="said">
+    <div><span class="t">12-13</span><q>不是干掉视频生成模型，是现在的能力。</q><span class="a">稿子从「谁干掉谁」改成「现在能做到哪」。</span></div>
+    <div><span class="t">12-13</span><q>你先把之前的旧的全部清理掉。别影响我。</q><span class="a">上一代模型的旧稿、旧实测全部挪走，用 6.3 的材料重写。</span></div>
+    <div><span class="t">12-15</span><q>还有没有更加震撼的，天工开物一样的那种，发挥你的艺术</q><span class="a">有了《天工》。</span></div>
+    <div><span class="t">12-15</span><q>没卡了就等待，然后多开。画质优先于时间</q><span class="a">不达标的帧全部作废重渲。</span></div>
+    <div><span class="t">12-16</span><q>我觉得这个剪口播还是真得在达芬奇里面我去手搓</q><span class="a">以后 AI 只出粗剪，我修完才算定稿。</span></div>
+    <div><span class="t">12-16</span><q>在迪士尼十二法则里面，有一个法则是对应主体的一个法则，你看看是否用上。</q><span class="a">没用上。开头改成一次只有一个主体。</span></div>
+    <div><span class="t">12-16</span><q>镜头转折有点太快了，然后转场有点太多了。</q><span class="a">第二章放慢，21 次变化减到 10 次。</span></div>
+    <div><span class="t">12-16</span><q>太慢了。不好。</q><span class="a">第三版：变化勤，但待在同一个场面里。</span></div>
+    <div><span class="t">12-16</span><q>怎么感觉是2个风格，</q><span class="a">不返工，写进片子当实测结论。</span></div>
+    <div><span class="t">12-16</span><q>就4：3，然后直接放进去就行。</q><span class="a">全片改 4:3，《天工》整幅横着放，不裁。</span></div>
+    <div><span class="t">12-17</span><q>应该是你需要给我更多的发散思维，而不是问我。</q><span class="a">封面重新想，两轮 15 张。</span></div>
+  </div>
+</section>
+
+<section id="lesson">
+  <div class="sec-head">
+    <div class="eyebrow">收获</div>
+    <h2>做完这条，我记住了三件事</h2>
+  </div>
+  <div class="takeaways">
+    <div class="tk"><div class="n">1</div><div><h3>它能查每一帧，看不出整条片</h3><p>有 49 帧的运动模糊不对，是它自己查出来重渲的。前后两个画风，每一帧它都查过，没觉得有问题，我看一遍就看出来了。</p></div></div>
+    <div class="tk"><div class="n">2</div><div><h3>先磨 33 秒，再一起铺</h3><p>开头改了五轮，定下「一次一个主体」「停住也要有东西在动」这几条。后四章照着这几条同时做，72 分钟就有了整片。</p></div></div>
+    <div class="tk"><div class="n">3</div><div><h3>渲染要一块一块存，机器用完就关</h3><p>4K 那次一块都没存下，租的 16 台又白转了约一小时。两件都不难，都是没人盯着的时候丢的。</p></div></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="sec-head">
+    <div class="eyebrow">问答</div>
+    <h2>常见问题</h2>
+  </div>
+  <div class="faq">
+    <div><h3>《天工》是视频生成模型做的吗？</h3><p>不是。GPT-6.3 Astra 写代码，在 Blender 里建模、打灯、架相机，再用 Cycles 逐帧算出来。1,152 帧，每秒 24 帧，4K。声音也是它自己做、自己混的。</p></div>
+    <div><h3>21 个小时都在干活吗？</h3><p>没有。12-15 16:53 开跑，12-16 13:59 结束，里面有很长时间在等云显卡：谷歌云上快的卡一直没货，它一边渲一边排队重试。</p></div>
+    <div><h3>人做了什么，AI 做了什么？</h3><p>我发了 249 条消息，录口播、手修粗剪、改稿、看片、想封面字、点发布。Claude Code 操作 1,561 次，claude -p 5 场 671 次，GPT-6.3 做这条片 17 场 1,464 次，跑《天工》主线程 3,166 次。</p></div>
+    <div><h3>声音是真人的吗？</h3><p>大部分是我录的。《天工》实测那一段，加上另外三处补的词和人名，是用这条录音克隆的。</p></div>
+    <div><h3>花了多少钱？</h3><p>租显卡 338 元。Claude Code、claude -p 和 Codex 走的都是包月会员，不按次扣钱，这里不折算。谷歌云显卡没有单独统计。</p></div>
+  </div>
+
+  <footer>
+    <p>消息条数和操作次数来自 12-12 到 12-17 的对话记录；Codex 的场次、用时和次数来自它自己的运行记录。《天工》的渲染进度、租卡经过取自当时的对话；画面返修的数字来自工程提交和各场交付说明。「我说过的话」摘自对话原文，有的只截了一半。循环片段从成片截取，第 158 帧和采样对比取自工程素材。</p>
+    <p>陈与小金 · 用 Claude Code、Codex、Blender、Remotion、DaVinci Resolve 制作 · <a href="https://github.com/chenyuxiaojin/vibevideo/tree/main/2026-12-06-gpt63-blender">文字版</a> · <a href="https://github.com/chenyuxiaojin/vibevideo">GitHub 仓库</a> · <a href="../">全部幕后</a></p>
+    <p><a href="../">← 全部幕后</a> · <a href="https://xiaochens.com/">个人网站</a> · <a href="https://blog.xiaochens.com/">博客</a> · <a href="https://github.com/chenyuxiaojin">GitHub</a> · <a href="https://www.youtube.com/@cyxj_ai">YouTube</a> · <a href="https://space.bilibili.com/505358756">B 站</a> · <a href="https://v.douyin.com/A1qVQrOgPjY/">抖音</a> · <a href="https://x.com/cyxjya">X</a></p>
+  </footer>
+</section>
+
+</main>
+<div id="tip" hidden></div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fmtT = function (s) { s = Math.floor(s); var m = Math.floor(s / 60), r = s % 60; return m + ':' + (r < 10 ? '0' : '') + r; };
+
+  // ── 12 段:[名字, 起(秒), 画面, 谁做的] ──
+  var SEG = [
+    ['钢柱变车灯', 8.2, '钢柱扫成线框，端面亮成车灯，拉开是一张车头线稿，再收成一行渲染代码。', '开头 · Codex 第 2 轮'],
+    ['先搭一条隧道', 122, '路、隧道、车一样样立起来，白模刷上红漆。', '第三章 · Codex · Blender 真渲'],
+    ['一条光线', 141.6, '从相机射出去，在车身和路面上弹，直到碰见一盏灯。', '第三章 · Codex'],
+    ['从噪点到干净', 149.3, '很多条光线一起算，满是噪点的车慢慢变干净。', '第三章 · Codex · Blender 真渲'],
+    ['墨线立起来', 383, '《天工》开头：书页上的织机图，一根根线从纸面站起来。', '《天工》· GPT-6.3'],
+    ['云海织机', 388, '墨线长成木头和铜，镜头往后退，织机立在云上。', '《天工》· GPT-6.3'],
+    ['一根丝', 399.5, '镜头钻进经线里，金箔一圈圈裹着丝。', '《天工》· GPT-6.3'],
+    ['金龙变山河', 412, '锦缎铺开成山水。画风就是从这儿变的。', '《天工》· GPT-6.3'],
+    ['两个画风', 478.6, '成片里把前 30 秒和最后 15 秒并排放。', '第六章 · claude -p 重做版'],
+    ['灯一挪，影子全变', 520.4, '讲三维空间难在哪：动一盏灯，整个棚的影子跟着动。', '第七章 · Codex · Blender 真渲'],
+    ['隔墙摆家具', 538.3, 'AI 看不见三维空间，像隔着一道墙指挥屋里的人摆家具。', '第七章 · Codex · Blender 真渲'],
+    ['代码堆出来的海', 571.5, '越贴近自然越吃力，浪是一点点算出来的。', '第七章 · Codex · Blender 真渲']
+  ];
+  var NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
+
+  // 开场播放器
+  var btns = $('segbtns'), pv = $('pv'), pcap = $('pcap');
+  btns.innerHTML = SEG.map(function (s, i) {
+    return '<li><button type="button" data-i="' + i + '" aria-pressed="' + (i === 5) + '"><b>' + (i + 1) + '</b>' + s[0] + '</button></li>';
+  }).join('');
+  var pick = function (i, play) {
+    var s = SEG[i];
+    pv.poster = 'clips/s' + (i + 1) + '.jpg'; pv.src = 'clips/s' + (i + 1) + '.mp4';
+    pv.setAttribute('aria-label', '第 ' + (i + 1) + ' 段：' + s[0]);
+    pcap.innerHTML = '<b>' + NUM[i] + ' ' + s[0] + '</b>　成片 ' + fmtT(s[1]) + ' 起<br>' + s[2];
+    btns.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(+b.dataset.i === i)); });
+    if (play && !reduce) { pv.preload = 'auto'; var p = pv.play(); if (p && p.catch) p.catch(function () {}); }
+  };
+  btns.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) pick(+b.dataset.i, true); });
+  pick(5, false);
+
+  // 12 段画面墙
+  $('segwall').innerHTML = SEG.map(function (s, i) {
+    return '<figure class="seg"><div class="v"><video src="clips/s' + (i + 1) + '.mp4" poster="clips/s' + (i + 1) + '.jpg" muted loop playsinline preload="none" aria-label="第 ' + (i + 1) + ' 段：' + s[0] + '" width="640" height="480"></video><span class="n">' + (i + 1) + '</span></div>' +
+      '<h4>' + NUM[i] + ' ' + s[0] + '<span>' + fmtT(s[1]) + ' 起</span></h4><p>' + s[2] + '</p><span class="m">' + s[3] + '</span></figure>';
+  }).join('');
+
+  // 横条图:[名字, 小字, 数值, 右侧文字, 颜色]
+  var bars = function (id, full, rows) {
+    $(id).innerHTML = rows.map(function (r) {
+      return '<div class="fn"><span class="lab">' + r[0] + '<small>' + r[1] + '</small></span><div class="bar"><i style="width:' + (r[2] / full * 100) + '%;background:' + (r[4] || 'var(--accent)') + '"></i></div><span class="t">' + r[3] + '</span></div>';
+    }).join('');
+  };
+  bars('frames', 1152, [
+    ['12-15 21:25', '重新开渲', 51, '51'],
+    ['12-15 22:45', '谷歌云显卡', 158, '158'],
+    ['12-16 10:10', '渲了一夜', 655, '655'],
+    ['12-16 11:41', '租的卡开始进场', 697, '697'],
+    ['12-16 12:08', '加到 16 台', 811, '811', 'var(--warm)'],
+    ['12-16 12:48', '只剩收尾', 1119, '1,119', 'var(--warm)'],
+    ['12-16 12:55', '全部收齐', 1152, '1,152', 'var(--warm)']
+  ]);
+  var W = 'var(--warm)';
+  bars('funnel', 1099, [
+    ['原始录音', '我 · 12-13', 1099, '18:19', '#B4BAC6'],
+    ['去重录', 'claude -p', 646, '10:46'],
+    ['重剪', 'GPT-6.3', 588, '9:48'],
+    ['手修开头', '我', 587, '9:47'],
+    ['补克隆音', '4 处', 702.5, '11:42', W],
+    ['加气口', '片头和章节停顿', 714, '11:54', W],
+    ['改稿 + 放原片', '《天工》48 秒完整放', 718.7, '11:59', W]
+  ]);
+  bars('beat', 6.9, [
+    ['开头 33 秒', '我认可的', 1.4, '1.4 秒', 'var(--track)'],
+    ['第一版', '「有点太快了」', 3.2, '3.2 秒'],
+    ['第二版', '「太慢了。不好。」', 6.9, '6.9 秒'],
+    ['第三版', '「pretty good」', 3.8, '3.8 秒', W]
+  ]);
+  bars('jit', 249, [
+    ['我提的时候', '12-16 19:57', 249, '249', '#E5484D'],
+    ['换移动方式', '20:21', 108, '108'],
+    ['重做《天工》一章', '21:49', 91, '91'],
+    ['查完接缝', '23:16', 79, '79']
+  ]);
+
+  // 时间图:时间写成「离第一天 0 点的分钟数」
+  var hm = function (s) { var p = s.split(':'); return (+p[0]) * 60 + (+p[1]); };
+  var clock = function (m) { m = m % 1440; return ('0' + Math.floor(m / 60)).slice(-2) + ':' + ('0' + m % 60).slice(-2); };
+  var gantt = function (id, T0, T1, step, rows) {
+    var pct = function (x) { return (x - T0) / (T1 - T0) * 100; };
+    $(id).innerHTML = rows.map(function (r) {
+      return '<div class="g-lab">' + r[0] + '<small>' + r[1] + '</small></div><div class="g-track">' + r[2].map(function (b) {
+        var x = hm(b[0]), y = hm(b[1]);
+        return '<div class="g-b ' + b[2] + '" style="left:' + pct(x) + '%;width:' + (Math.max(y - x, (T1 - T0) / 300) / (T1 - T0) * 100) + '%' + (b[2] === 'gpt' ? ';background:var(--warm)' : '') + '" data-tip="' + clock(x) + '–' + clock(y) + '　' + b[4] + '">' + (b[3] || '') + '</div>';
+      }).join('') + '</div>';
+    }).join('') + '<div></div><div class="g-axis">' + (function () { var s = ''; for (var h = Math.ceil(T0 / step) * step; h < T1; h += step) s += '<span style="left:' + pct(h) + '%">' + clock(h) + '</span>'; return s; })() + '</div>';
+  };
+  // 12-15 16:00 → 12-16 15:00;24:00 以后是第二天
+  gantt('gantt1', 960, 2340, 180, [
+    ['GPT-6.3', '持续模式', [
+      ['16:53', '19:38', 'main', '建模打样', '搭四段场景、反复渲小样自己看、做完音轨'],
+      ['20:41', '21:25', 'main', '', '换掉晨雾的算法，每帧时间砍一半'],
+      ['21:25', '36:55', 'main', '在谷歌云上逐帧渲，一边排队抢快卡', '渲一夜，第二天上午 10:10 到 655 帧'],
+      ['36:55', '37:59', 'main', '', '逐帧复查、合成、配声，13:59 结束']]],
+    ['第一次正式渲', '采样不够', [['19:38', '20:40', 'fix', '', '到点就停，最重的一帧只算了 14 次采样，只留下 31 帧']]],
+    ['我的电脑', 'M4 Max', [['34:29', '34:38', 'fix', '', '一帧测试渲了 4 分钟没出结果，内存占满，停掉']]],
+    ['租的显卡', '最多 16 台', [
+      ['35:04', '35:41', 'fix', '', '开机、装钥匙，重启时丢了 8 台，重租'],
+      ['35:41', '36:55', 'ren', '', '11:41 起陆续进场，12:55 左右帧全部收齐'],
+      ['36:55', '38:10', 'fix', '空转', '帧收齐了没关机，14:10 才全部关完']]]
+  ]);
+  gantt('gantt2', 660, 1440, 60, [
+    ['开头 33 秒', 'Codex 5 轮', [['11:12', '11:24', 'gpt', '', '第 1 轮'], ['11:36', '11:45', 'gpt', '', '第 2 轮'], ['11:49', '12:00', 'gpt', '', '第 3 轮'], ['12:03', '12:11', 'gpt', '', '第 4 轮'], ['12:39', '12:47', 'gpt', '', '第 5 轮']]],
+    ['第二章', 'Codex 4 轮', [['12:55', '13:14', 'gpt', '', '第一版：太快'], ['14:06', '14:22', 'gpt', '', '第二版：太慢'], ['14:35', '14:50', 'gpt', '', '第三版：可以'], ['15:01', '15:18', 'gpt', '', '第四版：修卡顿']]],
+    ['克隆补音', 'Claude Code', [['15:04', '15:19', 'main', '', '修干声、建音色、补 4 处'], ['20:45', '20:48', 'main', '', '按我改的稿重新克隆']]],
+    ['试 4:3', 'Codex', [['15:22', '15:33', 'gpt', '', '把做好的 102 秒改成 4:3 看行不行']]],
+    ['第三、四章', 'Codex 各 1 轮', [['15:43', '16:00', 'gpt', '3', '第三章「凭什么」'], ['16:19', '16:37', 'gpt', '4', '第四章「6.2 对 6.3」']]],
+    ['第五章', 'Codex', [['17:26', '17:48', 'gpt', '5', '第五章「天花板」，一次过']]],
+    ['第六章', 'claude -p', [['17:26', '18:28', 'sub', '6', '《天工》实测，三轮'], ['20:49', '21:33', 'sub', '重做', '按新稿整章重做']]],
+    ['第七章', 'Codex', [['17:26', '18:18', 'gpt', '7', '「建世界 对 画像素」，两轮']]],
+    ['第八章', 'claude -p', [['17:26', '18:32', 'sub', '8', '「怎么选」和片尾，两轮']]],
+    ['封面墙', 'claude -p', [['19:07', '19:22', 'sub', '', '抓真封面，抓到一半换 Claude Code 接手']]],
+    ['配乐音效', 'Codex', [['20:08', '20:23', 'gpt', '', '7 段配乐、16 个音效、109 个卡点']]],
+    ['查接缝', 'Codex', [['22:37', '23:15', 'gpt', '', '全片接缝逐帧查，查出来的都修']]]
+  ]);
+
+  // 分工格子:一格 = 10 次
+  document.querySelectorAll('.units').forEach(function (el) {
+    var n = Math.round(+el.dataset.n / 10), s = '';
+    for (var i = 0; i < n; i++) s += '<i style="background:' + el.dataset.c + '"></i>';
+    el.innerHTML = s;
+  });
+
+  // 循环片段:进入视口才播
+  var vids = document.querySelectorAll('.seg video');
+  if (!reduce && window.IntersectionObserver) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        var v = en.target;
+        if (en.isIntersecting) { if (v.preload === 'none') v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else v.pause();
+      });
+    }, { rootMargin: '120px' });
+    vids.forEach(function (v) { io.observe(v); });
+    io.observe(pv);
+  } else {
+    vids.forEach(function (v) { v.controls = true; }); pv.controls = true;
+  }
+
+  // 悬停提示
+  var tipEl = $('tip');
+  var show = function (el) {
+    tipEl.textContent = el.dataset.tip; tipEl.hidden = false;
+    var r = el.getBoundingClientRect(), w = tipEl.offsetWidth;
+    var x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), window.innerWidth - w - 8);
+    var y = r.top - tipEl.offsetHeight - 8; if (y < 8) y = r.bottom + 8;
+    tipEl.style.left = x + 'px'; tipEl.style.top = y + 'px';
+  };
+  var hide = function () { tipEl.hidden = true; };
+  document.querySelectorAll('[data-tip]').forEach(function (el) {
+    el.tabIndex = 0;
+    el.addEventListener('pointerenter', function () { show(el); });
+    el.addEventListener('pointerleave', hide);
+    el.addEventListener('focus', function () { show(el); });
+    el.addEventListener('blur', hide);
+  });
+  window.addEventListener('scroll', hide, { passive: true });
+
+  // 导航条高亮
+  var links = document.querySelectorAll('.chapters a');
+  var secs = Array.prototype.map.call(links, function (a) { return document.querySelector(a.getAttribute('href')); });
+  var mark = function () {
+    var y = window.scrollY + 120, cur = 0;
+    secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  };
+  window.addEventListener('scroll', mark, { passive: true }); mark();
+})();
+</script>
+</body>
+</html>

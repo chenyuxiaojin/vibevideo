@@ -7,10 +7,106 @@
 <!-- 新一期:在最上面加一个 <tr>,把「最新一期」挪给它 -->
 <table>
 <tr>
+<td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-11-27-ai-does-not-remember/"><img src="2026-11-27-ai-does-not-remember/cover.jpg" alt="如何让 AI 一直保持聪明？AI 其实不记得你说过什么封面"></a></td>
+<td>
+
+**最新一期** · 2026-12-24
+
+### [如何让 AI 一直保持聪明？AI 其实不记得你说过什么](https://chenyuxiaojin.github.io/vibevideo/2026-11-27-ai-does-not-remember/)
+
+我对 Claude Code 说了 4 句话、255 个字，它用掉 420 多万 Token，片子从这笔账讲起。画面 AI 用 16 分钟就铺满过一遍，我看到一半不想看了；之后 42 个子 agent 通宵重做、试 21 种字体、开场换到第五种，成片里一半以上的画面是发布当天才定的。
+
+28 天做完：我发了 404 条消息，Claude Code 动手 13,451 次，claude -p 另跑 7 次。
+
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-11-27-ai-does-not-remember/) · [文字版](2026-11-27-ai-does-not-remember/)
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/"><img src="2026-12-18-skydive/cover.jpg" alt="动动嘴，AI 真把视频剪完了？Skydive 实测封面"></a></td>
+<td>
+
+2026-12-20
+
+### [动动嘴，AI 真把视频剪完了？Skydive 实测](https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/)
+
+我对着电脑说话，OpenAI 的 Skydive 自己操作达芬奇，10 分钟把 19 分半的口播剪到 5 分 40 秒，再调色、降噪、导出。拍下来的 52 分钟，第二天交给 Claude Code 对齐、粗剪、调色、修声音；第一版发出去我又删了，开头加 7 秒快进重发。
+
+现场录了 52 分钟，第二天 8 小时 20 分做完：我发了 44 条消息，Claude Code 动手 652 次。
+
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/) · [文字版](2026-12-18-skydive/)
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/"><img src="2026-12-06-gpt63-blender/cover.jpg" alt="GPT-6.3 加 Blender，真能干翻视频模型吗？封面"></a></td>
+<td>
+
+2026-12-17
+
+### [GPT-6.3 加 Blender，真能干翻视频模型吗？](https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/)
+
+片子里那条 48 秒的《天工》，是我出一道题，GPT-6.3 自己在 Blender 里建模、打灯、配声音，跑了 21 小时，返工 95 帧，最后 15 秒还是换了画风。整条片的画面基本是 12-16 一天做的：开头改了五轮，后四章同时开工，72 分钟铺满。
+
+6 天做完：我发了 249 条消息，Claude Code 动手 1,561 次；GPT-6.3 做这条片动手 1,464 次，跑《天工》另算 3,166 次。
+
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/) · [文字版](2026-12-06-gpt63-blender/)
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-11-02-two-routes/"><img src="2026-11-02-two-routes/cover.jpg" alt="AI 做视频的两条路线：一条靠生成，一条靠 AI 写代码封面"></a></td>
+<td>
+
+2026-12-06
+
+### [AI 做视频的两条路线：一条靠生成，一条靠 AI 写代码](https://chenyuxiaojin.github.io/vibevideo/2026-11-02-two-routes/)
+
+十版稿子打分最高 87.5，全删重讲；开头那条日全食代码片跑了 9 次；画面铺完我嫌「刚及格」，一夜派 106 个 agent 四轮重做，后来又整片换成浅色纸底，做完撤掉。附大改前后对照和被否的版本。
+
+从立项到发出 35 天：我发了 511 条消息，Claude Code 动手 11,448 次，claude -p 另跑 10 次。
+
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-11-02-two-routes/) · [文字版](2026-11-02-two-routes/)
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-11-11-agent-memory/"><img src="2026-11-11-agent-memory/cover.jpg" alt="AI 的记忆是如何设计的？封面"></a></td>
+<td>
+
+2026-11-19
+
+### [AI 的记忆是如何设计的？](https://chenyuxiaojin.github.io/vibevideo/2026-11-11-agent-memory/)
+
+拆解 Anthropic 的 agent 记忆长文，17 分 58 秒。第一版整片 AI 派了 250 个子 agent 做了 4 个小时，我看完就叫停，一秒没留。重做时先把前 1 分钟磨到我点头，后面 17 分钟切成五段，5 个 claude -p 同时做，连做道具 55 分钟铺完。
+
+9 天做完：我发了 259 条消息，Claude Code 动手 11,025 次，claude -p 另跑 18 次。
+
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-11-11-agent-memory/) · [文字版](2026-11-11-agent-memory/)
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-11-04-10k-fans/"><img src="2026-11-04-10k-fans/cover.jpg" alt="如果把所有的粉丝都能记录下来，那是一个多牛的事情封面"></a></td>
+<td>
+
+2026-11-11
+
+### [如果把所有的粉丝都能记录下来，那是一个多牛的事情](https://chenyuxiaojin.github.io/vibevideo/2026-11-04-10k-fans/)
+
+一万粉丝纪念片，竖屏 3 分 05 秒。38 个子 agent 一个晚上做完第一版，我看完说触动不大，当天又改了 6 版：8,274 人的头像全部上墙，墙的速度改了 9 次，最后所有头像聚成「晚安」。
+
+8 天做完：我发了 99 条消息，Claude Code 动手 2,508 次。
+
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-11-04-10k-fans/) · [文字版](2026-11-04-10k-fans/)
+
+</td>
+</tr>
+<tr>
 <td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-10-13-claude-code-mods/"><img src="2026-10-13-claude-code-mods/cover.jpg" alt="给 Claude 页面换一个皮肤：Claude Code Mods封面"></a></td>
 <td>
 
-**最新一期** · 2026-11-06
+2026-11-06
 
 ### [给 Claude 页面换一个皮肤：Claude Code Mods](https://chenyuxiaojin.github.io/vibevideo/2026-10-13-claude-code-mods/)
 

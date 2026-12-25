@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skydive 实测幕后：我动嘴，它剪片，Claude Code 收尾 · 陈与小金</title>
+<meta name="description" content="《动动嘴，AI 真把视频剪完了？Skydive 实测》6 分 12 秒，真人出镜。现场录了 52 分钟：我只说话，OpenAI 的 Skydive 自己操作达芬奇，把一条 19 分半的口播剪到 5 分 40 秒。第二天 Claude Code 对齐素材、粗剪、调色、修声音；第一版发出去我又删了，开头加 7 秒快进重发。我发了 44 条消息，Claude Code 动手 652 次。">
+<meta name="author" content="陈与小金">
+<link rel="author" href="https://xiaochens.com/">
+<link rel="canonical" href="https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/">
+<link rel="alternate" type="text/markdown" href="https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/README.md" title="文字版">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="陈与小金 · 视频幕后">
+<meta property="og:title" content="Skydive 实测幕后：我动嘴，它剪片，Claude Code 收尾">
+<meta property="og:description" content="我只说话，Skydive 自己剪片、调色、导出；第二天 Claude Code 把 52 分钟现场收成 6 分钟。镜头没对上焦、相机没电、硬盘掉线、发出去又删掉重发，都在这一页。">
+<meta property="og:url" content="https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/">
+<meta property="og:image" content="https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="article:published_time" content="2026-12-25">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Skydive 实测幕后：我动嘴，它剪片，Claude Code 收尾">
+<meta name="twitter:description" content="现场 52 分钟，成片 6 分 12 秒。我发了 44 条消息，Claude Code 动手 652 次，发了两次。">
+<meta name="twitter:image" content="https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/cover.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://xiaochens.com/#person", "name": "陈与小金", "alternateName": ["chenyuxiaojin", "CYXJ"], "jobTitle": "Forward Deployed Engineer（FDE）· AI 落地", "description": "非程序员，用 Claude Code、Codex、Remotion 与 Agent Skills 把想法做成真实项目——选题、脚本、拍摄、剪辑、发布、复盘，全程公开。", "url": "https://xiaochens.com/", "knowsAbout": ["AI 内容生产", "AI 视频工作流", "Claude Code", "Remotion", "Agent Skills", "DaVinci Resolve", "非技术背景 AI 实操"], "sameAs": ["https://blog.xiaochens.com/", "https://github.com/chenyuxiaojin", "https://www.youtube.com/@cyxj_ai", "https://space.bilibili.com/505358756", "https://v.douyin.com/A1qVQrOgPjY/", "https://x.com/cyxjya", "https://chenyuxiaojin.github.io/vibevideo/"]}, {"@type": "VideoObject", "@id": "https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/#video", "name": "动动嘴，AI 真把视频剪完了？Skydive 实测", "description": "实测 OpenAI 的 Skydive：我只说话，它自己操作达芬奇转录、剪辑、调色、降噪、重新构图、导出。响应极快，但会员额度没撑到剪完，也分不清指令和自言自语。", "thumbnailUrl": ["https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/cover.jpg"], "uploadDate": "2026-12-20", "duration": "PT6M12S", "inLanguage": "zh-CN", "creator": {"@id": "https://xiaochens.com/#person"}, "keywords": "Skydive, OpenAI, AI 剪辑, 达芬奇, DaVinci Resolve, Claude Code"}, {"@type": "TechArticle", "@id": "https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/#article", "headline": "Skydive 实测幕后：我动嘴，它剪片，Claude Code 收尾", "description": "《动动嘴，AI 真把视频剪完了？Skydive 实测》6 分 12 秒，真人出镜。现场录了 52 分钟：我只说话，OpenAI 的 Skydive 自己操作达芬奇，把一条 19 分半的口播剪到 5 分 40 秒。第二天 Claude Code 对齐素材、粗剪、调色、修声音；第一版发出去我又删了，开头加 7 秒快进重发。我发了 44 条消息，Claude Code 动手 652 次。", "image": "https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/cover.jpg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "zh-CN", "author": {"@id": "https://xiaochens.com/#person"}, "publisher": {"@id": "https://xiaochens.com/#person"}, "mainEntityOfPage": "https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/", "about": [{"@id": "https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/#video"}, {"@type": "SoftwareApplication", "name": "Skydive"}, {"@type": "SoftwareApplication", "name": "Claude Code"}, {"@type": "SoftwareApplication", "name": "DaVinci Resolve"}]}, {"@type": "FAQPage", "@id": "https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/#faq", "mainEntity": [{"@type": "Question", "name": "这条视频里，人做了什么，AI 做了什么？", "acceptedAnswer": {"@type": "Answer", "text": "我在镜头前说话、给意见、拿相机，第二天自己手剪两轮、拖字幕、听声音、点发布，给 Claude Code 发了 44 条消息。Skydive 在现场动手：转录、切时间线、去气口、调色、降噪、重新构图、导出，剪的是我另一条片的口播。Claude Code 做的是这条实测片本身：搬素材、对齐、粗剪、调色、修声音、出封面、上传，动手 652 次。"}}, {"@type": "Question", "name": "Skydive 真的自己把视频剪完了吗？", "acceptedAnswer": {"@type": "Answer", "text": "剪完了。19 分半的口播，从我开口到剪成 5 分 40 秒用了大约 10 分钟，后面又调色、降噪、把人物挪到中间，按 H.265 导出。但它每一步都是我在旁边说一句它做一步，光调色就来回改了近 20 分钟，会员额度录到 16 分钟就提示用完了，后面用的是积分。"}}, {"@type": "Question", "name": "你们看到的这条片，是 Skydive 剪的吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。Skydive 剪的是画面里那条口播。拍它干活的这条实测片，是 Claude Code 粗剪、我手剪、Claude Code 再收尾的。"}}, {"@type": "Question", "name": "为什么发出去又删掉重发？", "acceptedAnswer": {"@type": "Answer", "text": "第一版里，我说完「帮我剪一下」，它真正动手剪的那十来分钟几乎全被跳过了。我想让大家看到它自己在剪，就删掉重做，在 0:07 加了 7 秒快进，当晚 23:12 重新发出。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "陈与小金 · 视频幕后", "item": "https://chenyuxiaojin.github.io/vibevideo/"}, {"@type": "ListItem", "position": 2, "name": "Skydive 实测幕后", "item": "https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/"}]}]}</script>
+<style>
+/* 版式照《流程全公开》幕后页:浅灰底 + 白卡片,系统字体,蓝色只给链接、主按钮和「AI」标记;这条成片是 16:9,配图一律 16:9 */
+:root {
+  --bg: #F2F2F4;
+  --panel: #FFFFFF;
+  --panel-2: #F0F1F4;
+  --line: #E2E2E6;
+  --ink: #1D1D1F;
+  --ink-2: #55555A;
+  --ink-3: #8A8A8F;
+  --accent: #0A66D6;
+  --demo: #8FB8F2; /* Skydive */
+  --p: #B9A8F0;    /* claude -p */
+  --track: #C9CED6;
+  --card: #6D5BD0; /* 章节卡 */
+  --shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 8px 24px rgba(0, 0, 0, .05);
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, video { max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1, h2, h3 { text-wrap: balance; margin: 0; letter-spacing: -.01em; }
+h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.3; font-weight: 700; }
+h3 { font-size: 20px; line-height: 1.4; font-weight: 700; }
+p { margin: 0; }
+code { font-family: var(--mono); font-size: .9em; background: var(--panel-2); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+.num { font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 13px; color: var(--ink-3); }
+.lead { color: var(--ink-2); max-width: 38em; }
+.muted { color: var(--ink-3); font-size: 13px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 40px); padding-block: 0 96px; }
+
+/* 顶部导航 */
+.chapters { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.chapters .inner { max-width: 1120px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 40px); display: flex; overflow-x: auto; scrollbar-width: none; }
+.chapters a { flex: 1 0 auto; color: var(--ink-3); font-size: 12px; padding: 10px 12px; border-bottom: 2px solid transparent; white-space: nowrap; text-align: center; }
+.chapters a:hover, .chapters a.on { color: var(--ink); border-bottom-color: var(--accent); text-decoration: none; }
+
+section { padding-top: 88px; scroll-margin-top: 48px; }
+.sec-head { display: grid; gap: 12px; margin-bottom: 36px; }
+
+/* 开场 */
+.hero { padding-top: 56px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: start; }
+.hero h1 { font-size: clamp(30px, 4.2vw, 44px); line-height: 1.22; font-weight: 700; margin-top: 14px; }
+.hero h1 em { font-style: normal; color: var(--accent); }
+.hero .lead { margin-top: 18px; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin-top: 28px; background: var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+.stat { background: var(--panel); padding: 14px 14px 12px; min-width: 0; }
+.stat b { display: block; font-size: 24px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat b small { font-size: 13px; font-weight: 400; color: var(--ink-2); margin-left: 3px; }
+.stat span { font-size: 12px; color: var(--ink-3); }
+.stats.in { margin: 0 0 28px; }
+.hero .stat b { font-size: clamp(18px, 1.9vw, 24px); white-space: nowrap; }
+.hero .stat b small { margin-left: 2px; }
+
+/* 开场小互动:点一步看那一刻的画面 */
+.pipe { border-radius: 16px; background: var(--panel); box-shadow: var(--shadow); padding: 14px; display: grid; gap: 12px; }
+.pipe-shot img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: #0B1220; }
+.pipe-shot img.contain { object-fit: contain; }
+.pipe-cap { font-size: 13px; color: var(--ink-2); min-height: 4.8em; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.steps button { width: 100%; height: 100%; font: 500 12px/1.35 var(--font); color: var(--ink-2); background: var(--panel-2); border: 1px solid transparent; border-radius: 8px; padding: 7px 4px 6px; cursor: pointer; display: grid; gap: 4px; justify-items: center; text-align: center; }
+.steps button:hover { color: var(--ink); }
+.steps button[aria-pressed="true"] { background: var(--panel); border-color: var(--accent); color: var(--ink); }
+.who { display: inline-grid; place-items: center; min-width: 22px; height: 18px; padding: 0 5px; border-radius: 999px; font: 600 10px/1 var(--font); }
+.who.me { background: var(--ink); color: var(--bg); }
+.who.ai { background: var(--accent); color: #fff; }
+.who.demo { background: var(--demo); color: #0A1A33; }
+.who.p { background: var(--p); color: #1E1240; }
+
+/* 分工:一格 = 20 次 */
+.share { display: grid; gap: 22px; border-radius: 16px; background: var(--panel); box-shadow: var(--shadow); padding: 22px clamp(14px, 2.6vw, 28px); }
+.sh-row { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; align-items: start; }
+.sh-lab { display: grid; gap: 2px; }
+.sh-lab .nm { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-2); }
+.sh-lab b { font-size: 30px; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.sh-lab b small { font-size: 14px; font-weight: 400; color: var(--ink-2); margin-left: 4px; }
+.sh-lab span.d { font-size: 12.5px; color: var(--ink-3); line-height: 1.5; }
+.units { display: flex; flex-wrap: wrap; gap: 3px; padding-top: 6px; }
+.units i { width: 10px; height: 10px; border-radius: 2px; }
+.sh-break { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 12.5px; color: var(--ink-2); }
+.sh-break b { font-weight: 600; color: var(--ink); margin-left: 4px; font-variant-numeric: tabular-nums; }
+
+/* 每天动手次数 */
+.daybar { margin-top: 26px; }
+.db { display: grid; grid-template-columns: repeat(var(--n, 10), minmax(0, 1fr)); gap: 4px; align-items: end; height: 150px; }
+.db div { position: relative; background: var(--accent); border-radius: 3px 3px 0 0; min-height: 2px; }
+.db div.me { background: var(--ink); }
+.db-x { display: grid; grid-template-columns: repeat(var(--n, 10), minmax(0, 1fr)); gap: 4px; font-size: 10.5px; color: var(--ink-3); text-align: center; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.db-n { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-size: 10.5px; color: var(--ink-2); white-space: nowrap; padding-bottom: 2px; font-variant-numeric: tabular-nums; }
+
+/* 时间线卡 */
+.days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.day { background: var(--panel); border-radius: 14px; box-shadow: var(--shadow); padding: 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.day .dt { font-size: 13px; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+.day .dt i { font-style: normal; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 11px; margin-right: 6px; }
+.day h3 { font-size: 17px; }
+.day ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; font-size: 13.5px; color: var(--ink-2); line-height: 1.6; }
+.day img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: #111; }
+.day img.contain { object-fit: contain; }
+
+/* 图表通用 */
+.chart { border-radius: 16px; background: var(--panel); box-shadow: var(--shadow); padding: 20px clamp(14px, 2.4vw, 24px) 18px; }
+.chart-h { display: flex; justify-content: space-between; align-items: baseline; gap: 12px 20px; flex-wrap: wrap; margin-bottom: 14px; }
+.chart-h h3 { font-size: 18px; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 8px; border-radius: 2px; display: inline-block; }
+
+/* 成片时间线 */
+.tl-scroll { overflow-x: auto; }
+.tl { min-width: 820px; display: grid; grid-template-columns: 104px minmax(0, 1fr); row-gap: 8px; column-gap: 12px; }
+.tl-lab { font-size: 12.5px; color: var(--ink-2); align-self: center; line-height: 1.35; }
+.tl-lab small { display: block; color: var(--ink-3); font-size: 11px; }
+.tl-track { position: relative; height: 30px; background: var(--bg); border-radius: 4px; }
+.tl-track.ch { height: 26px; background: none; }
+.tl-b { position: absolute; top: 3px; bottom: 3px; border-radius: 3px; overflow: hidden; font-size: 11px; line-height: 24px; padding: 0 6px; white-space: nowrap; cursor: default; }
+.tl-b.c { top: 0; bottom: 0; line-height: 26px; background: var(--panel-2); color: var(--ink-2); border-right: 2px solid var(--bg); border-radius: 0; text-align: center; padding: 0 2px; }
+.tl-b.c:nth-child(even) { background: var(--panel); }
+.tl-b.s { background: var(--demo); color: #0A1A33; text-align: center; padding: 0; font-weight: 600; border-right: 1px solid var(--panel); border-radius: 0; }
+.tl-b.s.car { background: var(--accent); color: #fff; }
+.tl-b.k { background: var(--card); }
+.tl-b.k.o { background: transparent; box-shadow: inset 0 0 0 2px var(--card); }
+.tl-axis { position: relative; height: 18px; }
+.tl-axis span { position: absolute; transform: translateX(-50%); font-size: 11px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.tl-axis span:first-child { transform: none; }
+
+figure { margin: 0; min-width: 0; }
+figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: #0B1220; }
+figcaption { font-size: 13px; color: var(--ink-3); margin-top: 6px; line-height: 1.55; }
+figcaption b { color: var(--ink); font-weight: 600; }
+
+/* 循环片段墙 */
+.segs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px 14px; }
+.segs.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.seg { display: grid; gap: 6px; align-content: start; min-width: 0; }
+.seg .v { position: relative; }
+.seg .v video, .seg .v img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: #0B1220; }
+.seg .n { position: absolute; left: 6px; top: 6px; font: 600 11px/1 var(--font); padding: 4px 6px; border-radius: 4px; background: rgba(255, 255, 255, .92); color: var(--ink); }
+.seg h4 { margin: 0; font-size: 14px; line-height: 1.45; font-weight: 700; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.seg h4 span { font-size: 11.5px; font-weight: 400; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.seg p { font-size: 13px; line-height: 1.6; color: var(--ink-2); }
+.seg q { font-size: 12.5px; color: var(--ink); quotes: "「" "」"; background: var(--panel-2); border-radius: 6px; padding: 6px 8px; line-height: 1.55; display: block; }
+.seg .m { font-size: 11.5px; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
+.principles > div { background: var(--panel); padding: 18px 20px; display: grid; gap: 6px; min-width: 0; align-content: start; }
+.principles b { font-size: 15px; font-weight: 600; }
+.principles p { font-size: 14px; color: var(--ink-2); }
+.principles .fig { font-size: 26px; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; color: var(--ink); }
+.gal-h { margin: 44px 0 14px; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.gal-h h3 { font-size: 18px; }
+
+.cards3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.cards3 .pick img { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.pits { margin-top: 40px; display: grid; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
+.pit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 20px; padding: 14px 20px; background: var(--panel); border-top: 1px solid var(--line); font-size: 14px; }
+.pit:first-child { border-top: 0; }
+.pit .a { color: var(--ink-2); }
+.pit-h { background: var(--panel-2); font-size: 12px; color: var(--ink-3); padding-block: 10px; }
+
+/* 原话时间线 */
+.said { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.said > div { display: grid; grid-template-columns: 92px minmax(0, 1fr) minmax(0, 1fr); gap: 18px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.said .t { color: var(--ink-3); font-size: 12.5px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.said q { color: var(--ink); quotes: "「" "」"; }
+.said .a { color: var(--ink-2); }
+
+/* 卡片列表 */
+.prompts { display: grid; gap: 12px; }
+.pq { background: var(--panel); border-radius: 12px; box-shadow: var(--shadow); padding: 14px 18px; display: grid; gap: 6px; min-width: 0; }
+.pq .h { font-size: 13px; color: var(--ink-3); display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; }
+.pq .h b { color: var(--ink); font-size: 15px; }
+.pq blockquote { margin: 0; border-left: 3px solid var(--accent); padding: 2px 0 2px 12px; font-size: 14.5px; color: var(--ink); line-height: 1.75; overflow-wrap: anywhere; }
+.pq p { font-size: 13px; color: var(--ink-2); }
+.mods { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.mod { background: var(--panel); border-radius: 12px; box-shadow: var(--shadow); padding: 14px 16px; display: grid; gap: 6px; align-content: start; min-width: 0; border: 1px solid transparent; }
+.mod:hover { border-color: var(--accent); text-decoration: none; }
+.mod b { font-family: var(--mono); font-size: 14px; color: var(--accent); }
+.mod span { font-size: 13px; color: var(--ink-2); line-height: 1.6; }
+.mod small { font-size: 11.5px; color: var(--ink-3); }
+.warn { margin-top: 18px; background: #FFF7E6; border: 1px solid #F3D9A4; border-radius: 12px; padding: 12px 16px; font-size: 13.5px; color: #6B4A00; }
+
+.takeaways { display: grid; }
+.tk { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 20px; padding: 26px 0; border-top: 1px solid var(--line); }
+.tk:last-child { border-bottom: 1px solid var(--line); }
+.tk .n { font-weight: 700; font-size: 40px; line-height: 1; color: var(--ink-3); }
+.tk h3 { font-size: 22px; margin-bottom: 8px; }
+.tk p { color: var(--ink-2); max-width: 46em; }
+
+.faq { display: grid; border-top: 1px solid var(--line); }
+.faq > div { padding: 20px 0; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+.faq h3 { font-size: 18px; }
+.faq p { color: var(--ink-2); max-width: 46em; }
+footer { margin-top: 64px; display: grid; gap: 8px; font-size: 13px; color: var(--ink-3); max-width: 60em; }
+
+#tip { position: fixed; z-index: 20; pointer-events: none; background: #1D1D1F; color: #fff; font-size: 12.5px; line-height: 1.5; padding: 7px 10px; border-radius: 6px; box-shadow: 0 6px 20px rgba(0, 0, 0, .25); max-width: 280px; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .days, .segs.three, .cards3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .segs, .mods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sh-row { grid-template-columns: 1fr; gap: 8px; }
+  .units i { width: 8px; height: 8px; }
+  .days, .principles, .segs.three, .cards3, .mods { grid-template-columns: 1fr; }
+  .segs { gap: 18px 10px; }
+  .pit { grid-template-columns: 1fr; gap: 4px; }
+  .pit-h { display: none; }
+  .said > div { grid-template-columns: 1fr; gap: 4px; }
+  .tk { grid-template-columns: 1fr; gap: 8px; }
+  .db-n { display: none; }
+  .db-x span:nth-child(even) { visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+.cards3.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pair + .muted { margin-top: 10px; }
+.tl-b.cam { background: var(--track); color: var(--ink); text-align: center; padding: 0; }
+.tl-b.ev { background: #D9463E; min-width: 4px; padding: 0; }
+@media (max-width: 620px) { .cards3.two { grid-template-columns: 1fr; } #cutbar .db-n { display: block; } #cutx span:nth-child(even) { visibility: visible; } }
+</style>
+</head>
+<body>
+<nav class="chapters" aria-label="章节">
+  <div class="inner">
+    <a href="#top">开场</a>
+    <a href="#share">分工</a>
+    <a href="#live">现场 52 分钟</a>
+    <a href="#clips">它自己动手</a>
+    <a href="#days">第二天</a>
+    <a href="#redo">返工</a>
+    <a href="#said">我说过的话</a>
+    <a href="#lesson">收获</a>
+    <a href="#faq">问答</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<header class="hero" id="top">
+  <div>
+    <div class="eyebrow"><a href="../" style="color:inherit">陈与小金 · 视频幕后</a> · 2026.12.18 – 12.20</div>
+    <h1>我动嘴，Skydive 剪，<em>Claude Code 收尾</em></h1>
+    <p class="lead">成片《动动嘴，AI 真把视频剪完了？Skydive 实测》，6 分 12 秒，16:9，真人出镜，没有做动画。我对着电脑说话，OpenAI 的 Skydive 自己操作达芬奇，剪我另一条片的口播。拍下来的 52 分钟，第二天交给 Claude Code 对齐、粗剪、调色、修声音。发出去一次，删掉，改了开头又发一次。</p>
+    <div class="stats">
+      <div class="stat"><b>52<small>分钟</small></b><span>现场录音</span></div>
+      <div class="stat"><b>44<small>条</small></b><span>我发的消息</span></div>
+      <div class="stat"><b>652<small>次</small></b><span>Claude Code 动手</span></div>
+      <div class="stat"><b>2<small>次</small></b><span>发了几次</span></div>
+    </div>
+  </div>
+  <div class="pipe" id="pipe">
+    <div class="pipe-shot"><img id="pipe-img" src="img/ask.jpg" alt="" width="960" height="540"></div>
+    <p class="pipe-cap" id="pipe-cap"></p>
+    <ol class="steps" id="steps" aria-label="这条片的六步"></ol>
+  </div>
+</header>
+
+<section id="share">
+  <div class="sec-head">
+    <div class="eyebrow">分工</div>
+    <h2>两个 AI，干的是两件事</h2>
+    <p class="lead">片子里的 AI 是 Skydive，剪的是我另一条片的口播。片子外的 AI 是 Claude Code，剪的是「拍 Skydive 干活」的这条片。</p>
+  </div>
+
+  <div class="share">
+    <div class="sh-row">
+      <div class="sh-lab"><span class="nm"><i class="who me">我</i>我</span><b>44<small>条消息</small></b><span class="d">现场开口指挥 Skydive；第二天给 Claude Code 发消息</span></div>
+      <div>
+        <div class="units" data-n="44" data-c="var(--ink)"></div>
+        <div class="sh-break"><span>出镜、说话、拿相机，自己手剪两轮，拖字幕，听声音选版本，定封面位置，改标题，点了两次发布</span></div>
+      </div>
+    </div>
+    <div class="sh-row">
+      <div class="sh-lab"><span class="nm"><i class="who demo">SD</i>Skydive（OpenAI）</span><b>19:30 → 5:40</b><span class="d">它剪的那条口播，前后时长是它自己报的</span></div>
+      <div>
+        <div class="sh-break" style="margin-top:6px"><span>开达芬奇、找素材、转录、建时间线、切片段、去气口、调色、降噪、重新构图、填导出设置、查渲染为什么失败、播放成片</span></div>
+        <p class="muted" style="margin-top:8px">它动了多少下、花了多少积分，我这边没有记录，不写。</p>
+      </div>
+    </div>
+    <div class="sh-row">
+      <div class="sh-lab"><span class="nm"><i class="who ai">CC</i>Claude Code（1 段对话 + 12 个子 agent）</span><b>652<small>次操作</small></b><span class="d">搬素材、三路对齐、粗剪、修字幕、调色、修声音、做快进、导出、封面、上传</span></div>
+      <div>
+        <div class="units" data-n="652" data-c="var(--accent)"></div>
+        <div class="sh-break"><span>跑命令<b>357</b></span><span>读文件<b>134</b></span><span>操作达芬奇<b>88</b></span><span>写和改文件<b>35</b></span><span>派活和沟通<b>17</b></span><span>其他<b>21</b></span></div>
+      </div>
+    </div>
+    <div class="daybar" aria-label="12 月 19 日每小时 Claude Code 动手次数">
+      <div class="chart-h" style="margin-bottom:22px"><h3 style="font-size:15px">12-19 每个小时动手多少次</h3><span class="muted">全部操作都在这一天</span></div>
+      <div class="db" id="db"></div>
+      <div class="db-x" id="dbx"></div>
+    </div>
+    <p class="muted">一格 = 2 次。统计范围：12-18 到首发平台发出为止，工具参数里提到这条片不少于 3 次的对话有两段，剔除一段（在修我自己的 mod 显示问题），剩 1 段，连同它派出去的 12 个子 agent。652 次里主线 453 次、子 agent 199 次；打开图片看了 107 次。不含：Skydive 自己的操作、修字幕脚本内部调用模型的次数、12-25 往其余平台上传，以及做这个幕后页的对话。一次「操作」指 AI 用一次工具，比如跑一条命令、读一个文件、在达芬奇里执行一步。</p>
+  </div>
+</section>
+
+<section id="live">
+  <div class="sec-head">
+    <div class="eyebrow">现场 52 分钟</div>
+    <h2>10 分钟剪完，剩下的时间在调色和等渲染</h2>
+    <p class="lead">12-18 晚上录的。下面是现场的真实时间，色块是它在忙什么，红条是出岔子的时刻。</p>
+  </div>
+
+  <div class="chart">
+    <div class="chart-h"><h3>录音 51:41</h3><div class="legend" id="tl-legend"></div></div>
+    <div class="tl-scroll"><div class="tl" id="tl"></div></div>
+    <p class="muted" style="margin-top:10px">时间以麦克风录音为准，悬停或聚焦可以看每一段。21:02 相机没电，21:36 我才把运动相机打开，中间 34 秒没有画面，只有声音。</p>
+  </div>
+  <div class="principles" style="margin-top:22px">
+    <div><span class="fig">10 分钟</span><b>从我开口到口播剪完</b><p>0:22 我说「你帮我剪」，它开达芬奇、先转录、建时间线、切。中间找错过一次素材。我嫌一段一段剪太慢，它自己去找批量删气口的办法。10:38 我说「你就剪成现在这个样子吧」，时间线停在 5 分 39 秒；后来在导出页上看得到，一共切成 91 段。</p></div>
+    <div><span class="fig">16:02</span><b>会员额度提示用完</b><p>调色调到一半，屏幕上跳出额度提示。后面全程用的是我的积分。</p></div>
+    <div><span class="fig">近 20 分钟</span><b>花在调色上</b><p>第一次它只做了色彩转换，我说没有电影感。它弹框反问我想要什么，我回「你问我的话那我要你干嘛」。它想翻我以前的片子参考，结果打开错的项目、再打开的又是一片「媒体离线」。后来是我一句一句说：暗部再暗一点，亮部再拉低。</p></div>
+    <div><span class="fig">13 分钟</span><b>从「你给我导出」到渲完</b><p>渲染先是没启动，它关掉达芬奇重开；接着渲染失败，一查是外接硬盘掉线了。我把硬盘插回去，它从头再渲。这一段成片里我全剪掉了。</p></div>
+  </div>
+</section>
+
+<section id="clips">
+  <div class="sec-head">
+    <div class="eyebrow">它自己动手</div>
+    <h2>成片里的 12 个瞬间</h2>
+    <p class="lead">每段 4 秒，从成片里直接截的，没有声音。鼠标在动、菜单在开，都是 Skydive 在操作；我只说话。</p>
+  </div>
+
+  <div class="segs" id="wall"></div>
+</section>
+
+<section id="days">
+  <div class="sec-head">
+    <div class="eyebrow">第二天</div>
+    <h2>12-19 下午 2 点 52 开工，晚上 11 点 12 发出</h2>
+    <p class="lead">从插上存储卡到第二次点发布，8 小时 20 分。</p>
+  </div>
+
+  <div class="days">
+    <article class="day"><span class="dt"><i>1</i>14:52 – 15:57</span><h3>搬素材、三路对齐</h3><img src="img/dji-before.jpg" alt="运动相机原片:相机没电后我举着运动相机拍自己和屏幕" loading="lazy" width="960" height="540"><ul><li>相机 4 段、运动相机 3 段、麦克风 2 段，AI 按声音波形对齐，摆成一条 51 分 41 秒的时间线</li><li>硬盘放不下，分两批搬。每个文件两边核对完全一致，才删原来那份</li></ul></article>
+    <article class="day"><span class="dt"><i>2</i>15:59 – 17:16</span><h3>5 个 Opus 5.5 粗剪</h3><img src="img/fast.jpg" alt="达芬奇时间线,Skydive 正在切口播" loading="lazy" width="960" height="540"><ul><li>先把 52 分钟录音转成文字，再切成 5 段，一个子 agent 看 10 分钟左右，定哪句留哪句剪</li><li>装回达芬奇：12 分 56 秒，95 段；拿不准的 41 段染成黄色给我看</li></ul></article>
+    <article class="day"><span class="dt"><i>3</i>17:17 – 18:07</span><h3>我自己手剪</h3><img src="img/talk.jpg" alt="结尾总结,我对着运动相机说话" loading="lazy" width="960" height="540"><ul><li>我从 12 分多钟剪到 7 分 54 秒，57 段</li><li>AI 逐刀查：没有黑场、没有切在话中间，有 8 段画面比声音早 1 帧</li></ul></article>
+    <article class="day"><span class="dt"><i>4</i>19:13 – 19:58</span><h3>修字幕、调色、压开头</h3><img src="img/sony-after.jpg" alt="调色后的相机画面" loading="lazy" width="960" height="540"><ul><li>字幕按麦克风录音重排，157 条</li><li>两台机器调成一个颜色</li><li>我发现开头没对上焦，1 分 38 秒压到 30 秒</li></ul></article>
+    <article class="day"><span class="dt"><i>5</i>20:09 – 21:47</span><h3>声音、封面、第一次发</h3><img src="img/awake.jpg" alt="封面用的那一帧,我摊手看镜头" loading="lazy" width="960" height="540"><ul><li>AI 出两版人声，我听完选了达芬奇混音那版</li><li>标题先让 5 个 AI 扮的观众过一遍，封面换了一张睁眼的</li><li>21:47 发出，6 分 22 秒，标题我自己改过</li></ul></article>
+    <article class="day"><span class="dt"><i>6</i>21:56 – 23:12</span><h3>删掉，加快进，重发</h3><img src="img/open-v1.jpg" alt="第一版开头:直接切到我说话" loading="lazy" width="960" height="540"><ul><li>我删了第一版，要加一段它自己动手剪的画面</li><li>来回 4 版时间线，最后定 7 秒快进</li><li>23:12 我点发布，6 分 12 秒；后台显示的发布时间是 12-20 00:20</li></ul></article>
+  </div>
+  <div class="share" style="margin-top:22px">
+    <div class="daybar" style="margin-top:0" aria-label="片长一版一版变短">
+      <div class="chart-h" style="margin-bottom:22px"><h3 style="font-size:15px">52 分钟怎么变成 6 分 12 秒</h3><span class="muted">柱子越矮片子越短</span></div>
+      <div class="db" id="cutbar" style="--n:6"></div>
+      <div class="db-x" id="cutx" style="--n:6"></div>
+    </div>
+  </div>
+</section>
+
+<section id="redo">
+  <div class="sec-head">
+    <div class="eyebrow">返工</div>
+    <h2>改得最多的是开头</h2>
+    <p class="lead">好几版是我否掉的，也有我自己拍的时候就埋下的。</p>
+  </div>
+
+  <div class="gal-h" style="margin-top:0"><h3>发出去又删掉：开头加 7 秒快进</h3><span class="muted">0:07 – 0:14</span></div>
+  <div class="cards3 two pair">
+    <figure><img src="img/open-v1.jpg" alt="第一版 0:08,我转头对镜头说他还知道先转录啊" loading="lazy" width="960" height="540"><figcaption><b>第一版 · 21:47 发，已删</b>　我说完「帮我剪一下」，下一个画面就是我转头感叹「他还知道先转录啊」。它怎么剪的，观众没看到。</figcaption></figure>
+    <figure><img src="img/fast.jpg" alt="第二版 0:11,快进里达芬奇时间线正在被切开" loading="lazy" width="960" height="540"><figcaption><b>第二版 · 23:12 发</b>　它自己剪的 10 分钟，压成 40 到 80 倍的快进，挑了 7 秒放在我摊手之后。</figcaption></figure>
+  </div>
+  <p class="muted">过程不顺。AI 第一次听错了机位，说用运动相机，我提醒那段是相机拍的；它先说原片 8 分钟，做的时候发现是 10 分钟。先压成 15 秒，我挑出 6 小段，它再加快一倍。中间试过把我的声音铺在快进上面，我看了说不好看，退回上一版。它帮我加了一句「他还知道先转录啊」，我后来又删了。音效找到一半，我说就这样吧，直接导出，所以这几秒是没有声音的。</p>
+
+  <div class="gal-h"><h3>开头没对上焦</h3></div>
+  <div class="cards3 two pair">
+    <figure><img src="img/blur.jpg" alt="前几分钟的显示器,放大后是糊的" loading="lazy" width="960" height="540"><figcaption><b>前几分钟</b>　焦点一直在我脸上，屏幕是糊的。AI 量了锐度，只有后面的四分之一。</figcaption></figure>
+    <figure><img src="img/sharp.jpg" alt="后面的显示器,放大后是清楚的" loading="lazy" width="960" height="540"><figcaption><b>后面</b>　同样大小截出来，时间码都看得清。</figcaption></figure>
+  </div>
+  <p class="muted">这个救不回来，那段时间没有别的机位，也没录屏。我问能不能直接删掉，AI 说删了开头就没头没尾，建议压到 20–30 秒，再把画面推近到我脸上。我说推近还不如不推，重点是屏幕上的进度。最后只压短，不推近。</p>
+
+  <div class="gal-h"><h3>相机没电，两台机器颜色对不上</h3></div>
+  <div class="cards3 two pair">
+    <figure><img src="img/sony-before.jpg" alt="相机原片,灰蒙蒙的 S-Log3" loading="lazy" width="960" height="540"><figcaption><b>相机原片</b>　S-Log3，拍出来就是灰的。</figcaption></figure>
+    <figure><img src="img/sony-after.jpg" alt="相机调色后" loading="lazy" width="960" height="540"><figcaption><b>相机调完</b>　用我上一条片的调色预设。直接套太暗，曝光提了 1.9 档。</figcaption></figure>
+    <figure><img src="img/dji-before.jpg" alt="运动相机原片,橙红偏亮" loading="lazy" width="960" height="540"><figcaption><b>运动相机原片</b>　橙得厉害，又亮。</figcaption></figure>
+    <figure><img src="img/dji-after.jpg" alt="运动相机调色后" loading="lazy" width="960" height="540"><figcaption><b>运动相机调完</b>　压暗、去橙、饱和度降到 0.6，往相机那边靠。</figcaption></figure>
+  </div>
+  <p class="muted">AI 拿两台机器同一时刻的画面配了 4,500 个对应点来算。第一次算歪了：人头离镜头近，两台机器看过去位置错开，把头发的颜色对到了墙上。剔掉这些点重算，肤色差到 0.02–0.03（满值 1）。墙面还是运动相机那边偏红一点，这个没拉平。</p>
+
+  <div class="gal-h"><h3>声音和封面，各挑了一次</h3></div>
+  <div class="cards3 two pair">
+    <figure><img src="img/blink.jpg" alt="5.6 秒,我正好在眨眼" loading="lazy" width="960" height="540"><figcaption><b>AI 默认放的那张</b>　成片 5.6 秒，我正好闭着眼。</figcaption></figure>
+    <figure><img src="img/awake.jpg" alt="5.43 秒,睁眼看镜头" loading="lazy" width="960" height="540"><figcaption><b>换上的这张</b>　往前退 0.17 秒，同一个摊手，眼睛是睁开的。</figcaption></figure>
+  </div>
+  <p class="muted">声音我要了两份对着听：一份走达芬奇自带的人声处理，再把 24 句偏轻的自言自语提起来、10 句偏响的压下去；一份用 RX 12 去口水音、去喷麦、去回声。两份响度对齐，免得谁响谁占便宜。我选了达芬奇那份。标题让 5 个 AI 扮的观众先看，4 个最想点「动动嘴，AI 能把视频剪完吗」；首发时我换成了自己的一句话，这个问法后来用在了其余平台。</p>
+
+  <div class="pits">
+    <div class="pit pit-h"><span>遇到的问题</span><span>怎么解决的</span></div>
+    <div class="pit"><span>粗剪装完，自检发现有一条轨道的位置不对</span><span class="a">先查是哪条、为什么，修好才交给我。</span></div>
+    <div class="pit"><span>我手剪的版本，结尾最后 8 秒声音和字幕对不上</span><span class="a">字幕说的是麦克风，声音放的是运动相机。AI 按字幕的说法在新时间线上重接，剪点放在两句话中间。</span></div>
+    <div class="pit"><span>额度用完那段我没说话，自动字幕却认出十几条「他没有」</span><span class="a">整份字幕改用麦克风录音逐句重排，这些全删；原话其实是「这是没有额度了吗」。</span></div>
+    <div class="pit"><span>用脚本往时间线放字幕，达芬奇崩了一次</span><span class="a">重开核对，东西都在。之后字幕都由我手动拖上去。</span></div>
+    <div class="pit"><span>我早就登录好了，AI 还停在原地等我回话</span><span class="a">我说「已经登录了呀」它才继续。它认了，是它的错。</span></div>
+    <div class="pit"><span>第二次上传特别慢，1.1 MB/s，算下来要 28 分钟</span><span class="a">我自己重新传了一次，就快了。</span></div>
+  </div>
+</section>
+
+<section id="said">
+  <div class="eyebrow">我说过的话</div>
+  <div class="sec-head" style="margin-top:12px">
+    <h2>真正改变了片子的那几句</h2>
+    <p class="lead">都是 12-19 对话记录里的原话。</p>
+  </div>
+  <div class="said">
+    <div><span class="t">17:22</span><q>本来我是想要一镜到底的</q><span class="a">AI 承认粗剪切了 95 刀，方向偏了，提议不删内容、把干等的地方快进，算下来要 15 到 17 分钟。我看完粗剪，还是决定剪短。</span></div>
+    <div><span class="t">17:29</span><q>索尼的slog3，这句话后面的转换宽色域的那一段要保留啊。</q><span class="a">接回去 28 秒，一直连到画面从灰变成有颜色。成片 0:41 之后那段快进就是它。</span></div>
+    <div><span class="t">19:52</span><q>在我 1 分 45 秒之前，我都没有对上焦，都是对到我人了，没有对到显示器，这咋办？</q><span class="a">AI 确认救不回来，列了四条路。</span></div>
+    <div><span class="t">19:57</span><q>其实还不如不推进呢……重点是展示屏幕上面的进度呀</q><span class="a">推近到人的方案作废，开头从 1 分 38 秒压到 30 秒，画面不动。</span></div>
+    <div><span class="t">20:23</span><q>用 RX 12 去处理一份，同样放进去，我听两份一起对比，哪一份声音好，我就用哪一份</q><span class="a">两份放在两条轨道上，听完选了达芬奇混音。</span></div>
+    <div><span class="t">20:51</span><q>这个封面的想法可以，但这张图里我是闭眼状态。请换一张图。</q><span class="a">换成同一个动作里睁眼的那一帧。</span></div>
+    <div><span class="t">21:56</span><q>我删除了，我要重新加一段，就是我说了剪辑之后的那一段，帮我加速剪辑。</q><span class="a">第一版作废，开始做快进。</span></div>
+    <div><span class="t">21:57</span><q>你能不能明白我的意思？你先和我对一下我的需求，再动手，行不行？</q><span class="a">AI 停手，先列出它的理解和 4 个要我定的点，我改了机位、说「对」，它才开始做。</span></div>
+    <div><span class="t">22:34</span><q>不太行，这样不好看。回到上一个。</q><span class="a">声音铺在快进上的那版不用，退回去。</span></div>
+    <div><span class="t">22:51</span><q>就这样吧，导出导出，上传。</q><span class="a">音效不找了，两个找音效的子 agent 停掉，直接导出。</span></div>
+  </div>
+</section>
+
+<section id="lesson">
+  <div class="sec-head">
+    <div class="eyebrow">收获</div>
+    <h2>做完这条，我记住了三件事</h2>
+  </div>
+  <div class="takeaways">
+    <div class="tk"><div class="n">1</div><div><h3>拍 AI 干活，焦点要对在屏幕上</h3><p>开头最值钱的那几分钟，它自己转录、自己切时间线，全是糊的。再开一个录屏，这条片会好看很多。电池也要先充满。</p></div></div>
+    <div class="tk"><div class="n">2</div><div><h3>说它厉害，得让人看见它在干</h3><p>第一版里我一直在感叹「速度好快」，它动手的画面却被剪没了。7 秒快进比我多说几句管用，所以宁可删掉重发。</p></div></div>
+    <div class="tk"><div class="n">3</div><div><h3>说不清楚的时候，先让它复述一遍</h3><p>快进那段我连说了几遍都没讲明白。让 Claude Code 先说它理解成了什么，机位的误会当场就露出来了，一句话就能改。</p></div></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="sec-head">
+    <div class="eyebrow">问答</div>
+    <h2>常见问题</h2>
+  </div>
+  <div class="faq">
+    <div><h3>这条视频里，人做了什么，AI 做了什么？</h3><p>我在镜头前说话、给意见、拿相机，第二天自己手剪两轮、拖字幕、听声音、点发布，给 Claude Code 发了 44 条消息。Skydive 在现场动手：转录、切时间线、去气口、调色、降噪、重新构图、导出，剪的是我另一条片的口播。Claude Code 做的是这条实测片本身：搬素材、对齐、粗剪、调色、修声音、出封面、上传，动手 652 次。</p></div><div><h3>Skydive 真的自己把视频剪完了吗？</h3><p>剪完了。19 分半的口播，从我开口到剪成 5 分 40 秒用了大约 10 分钟，后面又调色、降噪、把人物挪到中间，按 H.265 导出。但它每一步都是我在旁边说一句它做一步，光调色就来回改了近 20 分钟，会员额度录到 16 分钟就提示用完了，后面用的是积分。</p></div><div><h3>你们看到的这条片，是 Skydive 剪的吗？</h3><p>不是。Skydive 剪的是画面里那条口播。拍它干活的这条实测片，是 Claude Code 粗剪、我手剪、Claude Code 再收尾的。</p></div><div><h3>为什么发出去又删掉重发？</h3><p>第一版里，我说完「帮我剪一下」，它真正动手剪的那十来分钟几乎全被跳过了。我想让大家看到它自己在剪，就删掉重做，在 0:07 加了 7 秒快进，当晚 23:12 重新发出。</p></div>
+  </div>
+
+  <footer>
+    <p>消息条数和操作次数来自 12-19 的 1 段对话记录（含 12 个子 agent）；统计脚本留在本地。现场时间取自麦克风录音的时间码和粗剪时逐段看片的记录；19 分 30 秒、5 分 40 秒、91 段是现场画面里能直接看到的数字；片长、调色、响度的数字取自当天的对话记录。「我说过的话」摘自对话记录原文。循环片段和配图从成片截取，另有两张取自调色前的原片、三张取自已删掉的第一版。</p>
+    <p>陈与小金 · 用 Skydive、Claude Code、DaVinci Resolve 制作 · <a href="https://github.com/chenyuxiaojin/vibevideo/tree/main/2026-12-18-skydive">文字版</a> · <a href="https://github.com/chenyuxiaojin/vibevideo">GitHub 仓库</a> · <a href="../">全部幕后</a></p>
+  </footer>
+</section>
+
+</main>
+<div id="tip" hidden></div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var T = 3101; // 现场录音 51:41
+  var fmtT = function (s) { var m = Math.floor(s / 60), r = Math.floor(s - m * 60); return m + ':' + (r < 10 ? '0' : '') + r; };
+
+  // ── 开场六步 ──
+  var STEPS = [
+    ['开口', 'me', 'ask', 0, '「我有一条视频现在要剪，然后你帮我剪一下。」说完手一摊，它自己把达芬奇打开了。'],
+    ['它剪', 'demo', 'fast', 0, '先转录，再建时间线、切片段、批量删气口。19 分半的口播，10 分钟左右剪到 5 分 40 秒。'],
+    ['它导出', 'demo', 'dur', 0, '调色、降噪、把人挪到中间，按 H.265 导出。我问现在多长，它直接在屏幕上标给我看。'],
+    ['对齐粗剪', 'ai', 'dji-before', 0, '第二天 Claude Code 接手：相机、运动相机、麦克风按声音对齐，52 分钟粗剪到 12 分 56 秒。'],
+    ['手剪调色', 'me', 'sony-after', 0, '我手剪到 7 分 54 秒；Claude Code 把两台机器调成一个颜色，再修声音、修字幕。'],
+    ['删了重发', 'me', 'open-v1', 0, '第一版发出去我又删了：它自己剪的过程没放进来。加 7 秒快进，当晚重发。']
+  ];
+  var steps = $('steps'), pimg = $('pipe-img'), pcap = $('pipe-cap');
+  steps.innerHTML = STEPS.map(function (s, i) {
+    return '<li><button type="button" data-i="' + i + '" aria-pressed="' + (i === 0) + '"><i class="who ' + s[1] + '">' + ({ me: '我', demo: 'SD', ai: 'CC' })[s[1]] + '</i>' + s[0] + '</button></li>';
+  }).join('');
+  var pick = function (i) {
+    var s = STEPS[i];
+    pimg.src = 'img/' + s[2] + '.jpg'; pimg.alt = s[0]; pimg.className = s[3] ? 'contain' : '';
+    pcap.textContent = (i + 1) + '. ' + s[0] + '：' + s[4];
+    steps.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(+b.dataset.i === i)); });
+  };
+  steps.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) pick(+b.dataset.i); });
+  pick(0);
+  STEPS.forEach(function (s) { var im = new Image(); im.src = 'img/' + s[2] + '.jpg'; });
+
+  // ── 柱状图:[横轴, 数, 柱顶文字, 提示] ──
+  var bars = function (id, xid, D) {
+    var max = Math.max.apply(null, D.map(function (d) { return d[1]; }));
+    $(id).innerHTML = D.map(function (d) { return '<div style="height:' + Math.max(1.5, d[1] / max * 100) + '%" data-tip="' + d[3] + '"><span class="db-n">' + d[2] + '</span></div>'; }).join('');
+    $(xid).innerHTML = D.map(function (d) { return '<span>' + d[0] + '</span>'; }).join('');
+  };
+  bars('db', 'dbx', [[14, 18, 1], [15, 37, 3], [16, 132, 0], [17, 36, 4], [18, 5, 1], [19, 98, 4], [20, 115, 8], [21, 76, 9], [22, 128, 11], [23, 7, 3]].map(function (h) {
+    return [h[0] + ' 点', h[1], h[1], h[0] + ' 点：Claude Code 动手 ' + h[1] + ' 次，我发了 ' + h[2] + ' 条消息'];
+  }));
+  bars('cutbar', 'cutx', [['拼接', 3101, '51:41', '三路素材对齐后的全长'], ['粗剪', 776, '12:56', 'AI 粗剪，95 段'], ['我手剪', 474, '7:54', '我自己剪，57 段'], ['压开头', 406, '6:46', '没对上焦的开头从 1:38 压到 0:30'], ['第一版', 382, '6:22', '21:47 发出，后来删了'], ['第二版', 372, '6:12', '开头加 7 秒快进，23:12 重发']]);
+
+  // ── 成片里的 12 段:[片段, 名字, 成片秒, 说明, 原话] ──
+  var WALL = [
+    ['s1', '开口', 0, '屏幕上方那个小气泡就是它，听到什么写什么。', '我有一条视频现在要剪，然后你帮我剪一下'],
+    ['s2', '它自己剪', 7.6, '重发时加的 7 秒快进：开转录、切时间线、删气口。', ''],
+    ['s3', '先剪到这', 15.9, '口播剪完，时间线停在 5 分 39 秒，让它去调色。', '我觉得你就剪成现在这个样子吧'],
+    ['s4', '灰变成有颜色', 48, '它给 S-Log3 做色彩转换，预览里的画面一下子亮起来。', ''],
+    ['s5', '额度没了', 68.6, '录到 16 分钟，屏幕上跳出额度提示。', '这是什么意思，这是没有额度了吗'],
+    ['s6', '媒体离线', 153.6, '让它参考以前的调色，它打开旧项目，素材全红。', ''],
+    ['s7', '相机没电', 157.6, '主相机停了，我抓起运动相机接着拍，画面从这里换了机位。', '相机没电了'],
+    ['s8', '降噪放最前面', 179.6, '它自己拉了一个降噪节点，接在最前面。这个顺序是对的。', '拉了一个降噪的这个，线放在这儿'],
+    ['s9', '人不在中间', 211.3, '第一次重新构图没居中，我又说了一遍，第二次对了。', '我想他在中心位置'],
+    ['s10', '导出', 224.2, '它切到导出页，自己填编码、码率。', '编码用 H.265 吧'],
+    ['s11', '现在多长', 241, '我问时长，它在时间线旁边贴了一行字。', '这条视频原始时长是多少，现在是多长'],
+    ['s12', '我的评价', 270.6, '收尾是对着运动相机说的。', '响应速度极快，我很少给这么高的评价']
+  ];
+  $('wall').innerHTML = WALL.map(function (s) {
+    return '<figure class="seg"><div class="v"><video src="clips/' + s[0] + '.mp4" poster="clips/' + s[0] + '.jpg" muted loop playsinline preload="none" aria-label="' + s[1] + '" width="640" height="360"></video></div>' +
+      '<h4>' + s[1] + '<span>成片 ' + fmtT(s[2]) + '</span></h4>' + (s[4] ? '<q>' + s[4] + '</q>' : '') + '<p>' + s[3] + '</p></figure>';
+  }).join('');
+
+  // ── 现场时间线 ──
+  var pos = function (a, b) { return 'left:' + (a / T * 100) + '%;width:' + ((b - a) / T * 100) + '%'; };
+  var row = function (lab, sub, items, cls) {
+    return '<div class="tl-lab">' + lab + '<small>' + sub + '</small></div><div class="tl-track">' + items.map(function (r) {
+      return '<div class="tl-b ' + (r[3] || cls) + ' fit" style="' + pos(r[0], r[1]) + '" data-tip="' + fmtT(r[0]) + (r[3] === 'ev' ? '' : ' – ' + fmtT(r[1])) + ' ' + (r[4] || r[2]) + '">' + (r[3] === 'ev' ? '' : r[2]) + '</div>';
+    }).join('') + '</div>';
+  };
+  var t = row('Skydive 在忙', '按我说的一步步来', [[22, 638, '剪口播'], [638, 1808, '调色', 's car', '调色，中间换了好几次方向'], [1808, 1901, '构图'], [1904, 2706, '导出和渲染', 's', '导出和渲染，含硬盘掉线重来'], [2706, 2838, '看片', 's', '播放成片给我看']], 's');
+  t += row('相机', '拍我和屏幕', [[20, 1262, '相机'], [1337, 1365, '相机'], [1383, 1549, '相机'], [1575, 1643, '相机']], 'cam');
+  t += row('运动相机', '相机没电后接上', [[1296, 1346, '运动相机'], [1350, 2855, '运动相机'], [2857, 3033, '运动相机']], 'cam');
+  t += row('出岔子', '悬停看是什么', [[70, 80, '', 'ev', '找错素材，我纠正'], [962, 972, '', 'ev', '会员额度提示用完'], [1230, 1240, '', 'ev', '打开旧项目，媒体离线'], [1262, 1272, '', 'ev', '相机没电'], [2027, 2037, '', 'ev', '渲染没启动'], [2202, 2212, '', 'ev', '渲染失败，查出硬盘掉线'], [2739, 2749, '', 'ev', '播放成片，我连喊三遍停它才停']], 'ev');
+  t += '<div></div><div class="tl-axis">';
+  for (var m = 0; m <= 50; m += 5) t += '<span style="left:' + (m * 60 / T * 100) + '%">' + m + ':00</span>';
+  $('tl').innerHTML = t + '</div>';
+  $('tl-legend').innerHTML = '<span><i class="sw" style="background:var(--demo)"></i>它在忙</span><span><i class="sw" style="background:var(--accent)"></i>调色，最久的一段</span><span><i class="sw" style="background:#D9463E"></i>出岔子</span>';
+  var fit = function () {
+    document.querySelectorAll('.tl-b.fit').forEach(function (el) { el.style.color = ''; if (el.scrollWidth > el.clientWidth + 1) el.style.color = 'transparent'; });
+  };
+  window.addEventListener('load', fit); window.addEventListener('resize', fit); fit();
+
+  // ── 分工格子:一格 = 2 次 ──
+  document.querySelectorAll('.units').forEach(function (el) {
+    var n = Math.round(+el.dataset.n / 2), s = '';
+    for (var i = 0; i < n; i++) s += '<i style="background:' + el.dataset.c + '"></i>';
+    el.innerHTML = s;
+  });
+
+  // ── 循环片段:进入视口才播,减少动态时不自动播 ──
+  var vids = document.querySelectorAll('video');
+  if (!reduce && window.IntersectionObserver) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        var v = en.target;
+        if (en.isIntersecting) { if (v.preload === 'none') v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else v.pause();
+      });
+    }, { rootMargin: '120px' });
+    vids.forEach(function (v) { io.observe(v); });
+  } else {
+    vids.forEach(function (v) { v.controls = true; });
+  }
+
+  // ── 悬停提示 ──
+  var tipEl = $('tip');
+  var show = function (el) {
+    tipEl.textContent = el.dataset.tip; tipEl.hidden = false;
+    var r = el.getBoundingClientRect(), w = tipEl.offsetWidth;
+    var x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), window.innerWidth - w - 8);
+    var y = r.top - tipEl.offsetHeight - 8; if (y < 8) y = r.bottom + 8;
+    tipEl.style.left = x + 'px'; tipEl.style.top = y + 'px';
+  };
+  var hide = function () { tipEl.hidden = true; };
+  document.querySelectorAll('[data-tip]').forEach(function (el) {
+    el.tabIndex = 0;
+    el.addEventListener('pointerenter', function () { show(el); });
+    el.addEventListener('pointerleave', hide);
+    el.addEventListener('focus', function () { show(el); });
+    el.addEventListener('blur', hide);
+  });
+  window.addEventListener('scroll', hide, { passive: true });
+
+  // ── 导航条高亮当前段 ──
+  var links = document.querySelectorAll('.chapters a');
+  var secs = Array.prototype.map.call(links, function (a) { return document.querySelector(a.getAttribute('href')); });
+  var mark = function () {
+    var y = window.scrollY + 120, cur = 0;
+    secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  };
+  window.addEventListener('scroll', mark, { passive: true }); mark();
+})();
+</script>
+</body>
+</html>

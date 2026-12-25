@@ -33,6 +33,12 @@
 
 ## 制作幕后
 
+- [如何让 AI 一直保持聪明？AI 其实不记得你说过什么](https://chenyuxiaojin.github.io/vibevideo/2026-11-27-ai-does-not-remember/README.md)：我对 Claude Code 说了 4 句话、255 个字，它用掉 420 多万 Token，片子从这笔账讲起。画面 AI 用 16 分钟就铺满过一遍，我看到一半不想看了；之后 42 个子 agent 通宵重做、试 21 种字体、开场换到第五种，成片里一半以上的画面是发布当天才定的。28 天做完：我发了 404 条消息，Claude Code 动手 13,451 次，claude -p 另跑 7 次。
+- [动动嘴，AI 真把视频剪完了？Skydive 实测](https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/README.md)：我对着电脑说话，OpenAI 的 Skydive 自己操作达芬奇，10 分钟把 19 分半的口播剪到 5 分 40 秒，再调色、降噪、导出。拍下来的 52 分钟，第二天交给 Claude Code 对齐、粗剪、调色、修声音；第一版发出去我又删了，开头加 7 秒快进重发。现场录了 52 分钟，第二天 8 小时 20 分做完：我发了 44 条消息，Claude Code 动手 652 次。
+- [GPT-6.3 加 Blender，真能干翻视频模型吗？](https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/README.md)：片子里那条 48 秒的《天工》，是我出一道题，GPT-6.3 自己在 Blender 里建模、打灯、配声音，跑了 21 小时，返工 95 帧，最后 15 秒还是换了画风。整条片的画面基本是 12-16 一天做的：开头改了五轮，后四章同时开工，72 分钟铺满。6 天做完：我发了 249 条消息，Claude Code 动手 1,561 次；GPT-6.3 做这条片动手 1,464 次，跑《天工》另算 3,166 次。
+- [AI 做视频的两条路线：一条靠生成，一条靠 AI 写代码](https://chenyuxiaojin.github.io/vibevideo/2026-11-02-two-routes/README.md)：十版稿子打分最高 87.5，全删重讲；开头那条日全食代码片跑了 9 次；画面铺完我嫌「刚及格」，一夜派 106 个 agent 四轮重做，后来又整片换成浅色纸底，做完撤掉。附大改前后对照和被否的版本。从立项到发出 35 天：我发了 511 条消息，Claude Code 动手 11,448 次，claude -p 另跑 10 次。
+- [AI 的记忆是如何设计的？](https://chenyuxiaojin.github.io/vibevideo/2026-11-11-agent-memory/README.md)：拆解 Anthropic 的 agent 记忆长文，17 分 58 秒。第一版整片 AI 派了 250 个子 agent 做了 4 个小时，我看完就叫停，一秒没留。重做时先把前 1 分钟磨到我点头，后面 17 分钟切成五段，5 个 claude -p 同时做，连做道具 55 分钟铺完。9 天做完：我发了 259 条消息，Claude Code 动手 11,025 次，claude -p 另跑 18 次。
+- [如果把所有的粉丝都能记录下来，那是一个多牛的事情](https://chenyuxiaojin.github.io/vibevideo/2026-11-04-10k-fans/README.md)：一万粉丝纪念片，竖屏 3 分 05 秒。38 个子 agent 一个晚上做完第一版，我看完说触动不大，当天又改了 6 版：8,274 人的头像全部上墙，墙的速度改了 9 次，最后所有头像聚成「晚安」。8 天做完：我发了 99 条消息，Claude Code 动手 2,508 次。
 - [给 Claude 页面换一个皮肤：Claude Code Mods](https://chenyuxiaojin.github.io/vibevideo/2026-10-13-claude-code-mods/README.md)：片子里演示的 mod，是 AI 在后台开一个干净的 Claude Code、一句话当场做出来再自己录下来的；19 段画面交给 9 个子 agent 同时做，第一版就交了。附视频里的提示词和 8 个 mod 下载。25 天做完：我发了 335 条消息，Claude Code 动手 12,759 次。
 - [智驾是如何看视频的](https://chenyuxiaojin.github.io/vibevideo/2026-10-18-36-frames/README.md)：画面全是代码写的 3D：夜路、红车、塑料袋。一个晚上 Claude Code 派 12 个 agent 并行各搭一段，另有 agent 做音效、配乐、精修，交付前自己查出并修好 39 秒定格、空音效轨和一百多帧闪烁。我发了 102 条消息，AI 操作 4,736 次；包装那一晚 37 个 agent、3,216 次操作，我一条消息没发。
 - [怎么更有野心：写给用模型的人的教程](https://chenyuxiaojin.github.io/vibevideo/2026-10-19-more-ambitious/README.md)：画面推倒重做了一遍：开头 3 个方向 × 3 个档位 9 版同时跑，我挑了 AI 排在最后的那版；第 2–7 章各一个 claude -p 重做，12 个质检官只看画面猜意思、打分，返修两轮。从刷到原文到发出去 71 小时：我发了 144 条消息，Claude Code 动手 4,949 次，claude -p 另跑 12 次、$93.82。
