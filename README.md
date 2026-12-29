@@ -240,7 +240,7 @@
 
 **陈与小金**（chenyuxiaojin）· 非程序员，用 Claude Code 做一切 · [个人网站](https://xiaochens.com/) · [博客](https://blog.xiaochens.com/) · [GitHub](https://github.com/chenyuxiaojin) · [YouTube](https://www.youtube.com/@cyxj_ai) · [B 站](https://space.bilibili.com/505358756) · [抖音](https://v.douyin.com/A1qVQrOgPjY/) · [X](https://x.com/cyxjya)
 
-转载请注明出处：本仓库的文字和流程采用 [CC BY 4.0](LICENSE)，可以转发、引用、改编，但要署名「陈与小金」并附上本仓库链接。封面图含本人肖像，不在此协议内，保留所有权利。
+转载请注明出处：本仓库的文字和流程采用 [CC BY-NC 4.0](LICENSE)，非商业用途可以转发、引用、改编，但要署名「陈与小金」并附上本仓库链接；商用请先联系作者。封面图含本人肖像，不在此协议内，保留所有权利。
 
 <details>
 <summary>关于作者 / About / 给 AI 读的索引</summary>

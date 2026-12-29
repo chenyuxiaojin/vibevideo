@@ -53,4 +53,4 @@ cp -R vibevideo/2026-07-09-find-your-unknowns/盲区扫描 \
 
 ## 许可
 
-本文件夹里的两个 Skill 指令及使用说明沿用原仓库的 [MIT License](LICENSE)，范围说明见 [NOTICE.md](NOTICE.md)；本仓库其余内容按根目录 LICENSE（CC BY 4.0）。
+本文件夹里的两个 Skill 指令及使用说明沿用原仓库的 [PolyForm Noncommercial 1.0.0](LICENSE)，范围说明见 [NOTICE.md](NOTICE.md)；本仓库其余内容按根目录 LICENSE（CC BY-NC 4.0）。
