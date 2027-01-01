@@ -33,6 +33,7 @@
 
 ## 制作幕后
 
+- [2026 年，极速变化的一年](https://chenyuxiaojin.github.io/vibevideo/2026-12-29-year-2026/README.md)：2026 年全球 AI 科技年终混剪，5 分 22 秒、430 个镜头。Codex 在代码里剪了三十剪，6 剪整版没留，开场四秒多就试了 17 版；Claude Code 看片提意见、体检、上传。72 小时做完：我发了 207 条消息，Codex 动手 12,274 次，Claude Code 动手 579 次。
 - [如何让 AI 一直保持聪明？AI 其实不记得你说过什么](https://chenyuxiaojin.github.io/vibevideo/2026-11-27-ai-does-not-remember/README.md)：我对 Claude Code 说了 4 句话、255 个字，它用掉 420 多万 Token，片子从这笔账讲起。画面 AI 用 16 分钟就铺满过一遍，我看到一半不想看了；之后 42 个子 agent 通宵重做、试 21 种字体、开场换到第五种，成片里一半以上的画面是发布当天才定的。28 天做完：我发了 404 条消息，Claude Code 动手 13,451 次，claude -p 另跑 7 次。
 - [动动嘴，AI 真把视频剪完了？Skydive 实测](https://chenyuxiaojin.github.io/vibevideo/2026-12-18-skydive/README.md)：我对着电脑说话，OpenAI 的 Skydive 自己操作达芬奇，10 分钟把 19 分半的口播剪到 5 分 40 秒，再调色、降噪、导出。拍下来的 52 分钟，第二天交给 Claude Code 对齐、粗剪、调色、修声音；第一版发出去我又删了，开头加 7 秒快进重发。现场录了 52 分钟，第二天 8 小时 20 分做完：我发了 44 条消息，Claude Code 动手 652 次。
 - [GPT-6.3 加 Blender，真能干翻视频模型吗？](https://chenyuxiaojin.github.io/vibevideo/2026-12-06-gpt63-blender/README.md)：片子里那条 48 秒的《天工》，是我出一道题，GPT-6.3 自己在 Blender 里建模、打灯、配声音，跑了 21 小时，返工 95 帧，最后 15 秒还是换了画风。整条片的画面基本是 12-16 一天做的：开头改了五轮，后四章同时开工，72 分钟铺满。6 天做完：我发了 249 条消息，Claude Code 动手 1,561 次；GPT-6.3 做这条片动手 1,464 次，跑《天工》另算 3,166 次。

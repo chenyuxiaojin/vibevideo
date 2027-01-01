@@ -7,10 +7,26 @@
 <!-- 新一期:在最上面加一个 <tr>,把「最新一期」挪给它 -->
 <table>
 <tr>
+<td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-12-29-year-2026/"><img src="2026-12-29-year-2026/cover.jpg" alt="2026 年，极速变化的一年封面"></a></td>
+<td>
+
+**最新一期** · 2027-01-01
+
+### [2026 年，极速变化的一年](https://chenyuxiaojin.github.io/vibevideo/2026-12-29-year-2026/)
+
+2026 年全球 AI 科技年终混剪，5 分 22 秒、430 个镜头。Codex 在代码里剪了三十剪，6 剪整版没留，开场四秒多就试了 17 版；Claude Code 看片提意见、体检、上传。
+
+72 小时做完：我发了 207 条消息，Codex 动手 12,274 次，Claude Code 动手 579 次。
+
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-12-29-year-2026/) · [文字版](2026-12-29-year-2026/)
+
+</td>
+</tr>
+<tr>
 <td width="46%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-11-27-ai-does-not-remember/"><img src="2026-11-27-ai-does-not-remember/cover.jpg" alt="如何让 AI 一直保持聪明？AI 其实不记得你说过什么封面"></a></td>
 <td>
 
-**最新一期** · 2026-12-24
+2026-12-24
 
 ### [如何让 AI 一直保持聪明？AI 其实不记得你说过什么](https://chenyuxiaojin.github.io/vibevideo/2026-11-27-ai-does-not-remember/)
 
